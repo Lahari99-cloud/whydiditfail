@@ -325,13 +325,13 @@ def diff_command(
     after: Path = typer.Argument(..., exists=True, readable=True, help="Later .wdif snapshot."),
     json_output: bool = typer.Option(False, "--json", help="Emit machine-readable diff."),
     output: Optional[Path] = typer.Option(None, "--output", "-o", help="Write canonical EvidenceDiff JSON."),
-    legacy: bool = typer.Option(False, "--legacy", help="Use the legacy diagnostic snapshot diff."),
+    evidence: bool = typer.Option(False, "--evidence", help="Use the EvidenceDiff v1 structural comparison."),
 ):
-    """Diff two evidence snapshots for structural evidence regressions."""
+    """Diff two snapshots using the stable v0.1 diagnostic contract."""
 
     before_snapshot = EvidenceSnapshotEngine.load_snapshot(before)
     after_snapshot = EvidenceSnapshotEngine.load_snapshot(after)
-    if legacy:
+    if not evidence:
         result = diff_snapshots(before_snapshot, after_snapshot)
         if json_output:
             console.print_json(data=result)
@@ -345,7 +345,7 @@ def diff_command(
                 f"[bold]After manifest valid:[/bold] {result['snapshot_b_manifest_valid']}\n"
                 f"[bold]Diagnostic changes:[/bold] {result['diagnostic_diff']['changed_count']}\n"
                 f"[bold]Propagation depth delta:[/bold] {result['propagation_depth']['delta']}",
-                title="WDIF Legacy Snapshot Diff",
+                title="WDIF Snapshot Diff",
                 border_style="cyan",
             )
         )

@@ -30,7 +30,7 @@ downstream answer.
 wdif replay baseline.wdif
 wdif replay candidate.wdif
 wdif align baseline.wdif candidate.wdif
-wdif diff baseline.wdif candidate.wdif
+wdif diff baseline.wdif candidate.wdif --evidence
 ```
 
 Machine-readable artifacts:

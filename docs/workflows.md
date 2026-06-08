@@ -53,11 +53,12 @@ For snapshots:
 
 ```bash
 wdif diff reports/baseline.wdif reports/candidate.wdif \
+  --evidence \
   --output reports/evidence-diff.json
 ```
 
-Use `wdif diff --legacy` only when the v0.1 diagnostic-only snapshot comparison
-is specifically required.
+Without `--evidence`, `wdif diff` preserves the v0.1 diagnostic-only snapshot
+comparison contract.
 
 ```python
 from wdif import diff_evidence

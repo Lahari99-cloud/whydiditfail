@@ -28,7 +28,7 @@ candidate_only: 3
 matched: 4
 ```
 
-## `wdif diff baseline.wdif candidate.wdif`
+## `wdif diff baseline.wdif candidate.wdif --evidence`
 
 ```text
 added_operations: 3

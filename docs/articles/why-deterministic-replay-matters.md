@@ -94,7 +94,7 @@ This is why WDIF exposes:
 ```bash
 wdif snapshot trace.json --output trace.wdif
 wdif replay trace.wdif
-wdif diff before.wdif after.wdif
+wdif diff before.wdif after.wdif --evidence
 ```
 
 The goal is not to replace observability platforms. The goal is to make AI failure explanations reproducible enough to trust.

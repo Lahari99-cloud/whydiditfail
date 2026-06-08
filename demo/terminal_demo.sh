@@ -20,5 +20,5 @@ $WDIF_CMD align baseline.wdif candidate.wdif
 sleep 1
 
 echo
-echo "$ wdif diff baseline.wdif candidate.wdif"
-$WDIF_CMD diff baseline.wdif candidate.wdif
+echo "$ wdif diff baseline.wdif candidate.wdif --evidence"
+$WDIF_CMD diff baseline.wdif candidate.wdif --evidence

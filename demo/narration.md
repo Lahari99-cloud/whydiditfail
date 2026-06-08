@@ -21,9 +21,9 @@ and answer are aligned semantically. The retry chain is new candidate-only
 structure.
 
 1:00 - 1:20
-`wdif diff baseline.wdif candidate.wdif` shows the regression artifact: added
-retry operations, parent-child topology changes, value changes, new diagnostics,
-and deterministic machine-readable output for CI.
+`wdif diff baseline.wdif candidate.wdif --evidence` shows the regression
+artifact: added retry operations, parent-child topology changes, value changes,
+new diagnostics, and deterministic machine-readable output for CI.
 
 1:20 - 1:30
 The point is simple: replay proves the evidence is stable, alignment tells us

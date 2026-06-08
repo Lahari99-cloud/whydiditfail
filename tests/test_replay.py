@@ -279,7 +279,7 @@ def test_cli_align_and_structural_diff_snapshots(tmp_path: Path):
     )
     evidence_diff = runner.invoke(
         app,
-        ["diff", str(baseline_snapshot), str(candidate_snapshot), "--json"],
+        ["diff", str(baseline_snapshot), str(candidate_snapshot), "--evidence", "--json"],
     )
 
     assert alignment.exit_code == 0
@@ -288,3 +288,38 @@ def test_cli_align_and_structural_diff_snapshots(tmp_path: Path):
     assert evidence_diff.exit_code == 0
     assert '"added_operations": 1' in evidence_diff.output
     assert '"schema_version": "wdif.evidence-diff.v1"' in evidence_diff.output
+
+
+def test_cli_diff_preserves_v1_default_contract(tmp_path: Path):
+    trace_file = tmp_path / "trace.json"
+    snapshot_file = tmp_path / "trace.wdif"
+    trace_file.write_text(
+        json.dumps(
+            {
+                "spans": [
+                    {
+                        "id": "root",
+                        "trace_id": "compatibility",
+                        "name": "root",
+                        "attributes": {"openinference.span.kind": "CHAIN"},
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+    EvidenceSnapshotEngine.save_snapshot(
+        EvidenceSnapshotEngine().capture_trace_file(trace_file),
+        snapshot_file,
+    )
+
+    result = runner.invoke(
+        app,
+        ["diff", str(snapshot_file), str(snapshot_file), "--json"],
+    )
+
+    assert result.exit_code == 0
+    payload = json.loads(result.output)
+    assert "trace_id_matches" in payload
+    assert "diagnostic_diff" in payload
+    assert "schema_version" not in payload

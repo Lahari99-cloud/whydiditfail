@@ -354,7 +354,7 @@ candidate_only: {alignment["summary"].get("candidate_only", 0)}
 matched: {alignment["summary"].get("matched", 0)}
 ```
 
-## `wdif diff baseline.wdif candidate.wdif`
+## `wdif diff baseline.wdif candidate.wdif --evidence`
 
 ```text
 added_operations: {evidence_diff["summary"]["added_operations"]}
@@ -389,8 +389,8 @@ $WDIF_CMD align baseline.wdif candidate.wdif
 sleep 1
 
 echo
-echo "$ wdif diff baseline.wdif candidate.wdif"
-$WDIF_CMD diff baseline.wdif candidate.wdif
+echo "$ wdif diff baseline.wdif candidate.wdif --evidence"
+$WDIF_CMD diff baseline.wdif candidate.wdif --evidence
 """
 
 
@@ -418,9 +418,9 @@ and answer are aligned semantically. The retry chain is new candidate-only
 structure.
 
 1:00 - 1:20
-`wdif diff baseline.wdif candidate.wdif` shows the regression artifact: added
-retry operations, parent-child topology changes, value changes, new diagnostics,
-and deterministic machine-readable output for CI.
+`wdif diff baseline.wdif candidate.wdif --evidence` shows the regression
+artifact: added retry operations, parent-child topology changes, value changes,
+new diagnostics, and deterministic machine-readable output for CI.
 
 1:20 - 1:30
 The point is simple: replay proves the evidence is stable, alignment tells us
@@ -462,7 +462,7 @@ downstream answer.
 wdif replay baseline.wdif
 wdif replay candidate.wdif
 wdif align baseline.wdif candidate.wdif
-wdif diff baseline.wdif candidate.wdif
+wdif diff baseline.wdif candidate.wdif --evidence
 ```
 
 Machine-readable artifacts:

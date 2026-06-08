@@ -23,7 +23,10 @@ def test_launch_demo_fixtures_are_runnable(tmp_path: Path):
     assert runner.invoke(app, ["replay", str(candidate)]).exit_code == 0
 
     alignment = runner.invoke(app, ["align", str(baseline), str(candidate), "--json"])
-    evidence_diff = runner.invoke(app, ["diff", str(baseline), str(candidate), "--json"])
+    evidence_diff = runner.invoke(
+        app,
+        ["diff", str(baseline), str(candidate), "--evidence", "--json"],
+    )
 
     assert alignment.exit_code == 0
     assert evidence_diff.exit_code == 0
