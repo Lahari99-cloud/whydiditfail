@@ -1,0 +1,455 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:0e3cbc3423698937312958a67ecc3095a00163cadb0d9d82da71cfd318287e05",
+          "normalized_name": "policy.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "733c866a066e3fe5",
+          "span_kind": "INTERNAL",
+          "trace_id": "a24c8208e0904c519710faf93e2f3689"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:0e3cbc3423698937312958a67ecc3095a00163cadb0d9d82da71cfd318287e05",
+          "normalized_name": "policy.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "1e00c294a085f900",
+          "span_kind": "INTERNAL",
+          "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:0e3cbc3423698937312958a67ecc3095a00163cadb0d9d82da71cfd318287e05",
+          "normalized_name": "policy.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "733c866a066e3fe5",
+          "span_kind": "INTERNAL",
+          "trace_id": "a24c8208e0904c519710faf93e2f3689"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:76897bad3b20491b87a18cb7e0b2f8e9c4642e1f8abe193054b50070a54deb8a",
+          "normalized_name": "executive.summary",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "23f4c24e4ef4b3a8",
+          "span_kind": "INTERNAL",
+          "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+        },
+        "score": 0.7,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 0.0,
+          "operation_fingerprint": 0.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:86729a447125a98fce9b9266985ddddcf84d10ec97d63ddfc0058493d68fb102",
+          "normalized_name": "policy.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "bd1f076bbefe0c75",
+          "span_kind": "INTERNAL",
+          "trace_id": "a24c8208e0904c519710faf93e2f3689"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:86729a447125a98fce9b9266985ddddcf84d10ec97d63ddfc0058493d68fb102",
+          "normalized_name": "policy.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "4bb39431571e2e12",
+          "span_kind": "INTERNAL",
+          "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:ea984ebdf267b2804b290038b144a98c0c96da4be2aa02e78c78011aa5b107d8",
+          "normalized_name": "compliance.rag",
+          "operation_type": "chain",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "9a750fae56a763f1",
+          "span_kind": "INTERNAL",
+          "trace_id": "a24c8208e0904c519710faf93e2f3689"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:ea984ebdf267b2804b290038b144a98c0c96da4be2aa02e78c78011aa5b107d8",
+          "normalized_name": "compliance.rag",
+          "operation_type": "chain",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "aeaf982d7516bd99",
+          "span_kind": "INTERNAL",
+          "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+        },
+        "score": 0.973333,
+        "score_components": {
+          "child_neighborhood": 0.6666666666666666,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      }
+    ],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:0e3cbc3423698937312958a67ecc3095a00163cadb0d9d82da71cfd318287e05",
+            "normalized_name": "policy.answer",
+            "operation_type": "llm",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "733c866a066e3fe5",
+            "span_kind": "INTERNAL",
+            "trace_id": "a24c8208e0904c519710faf93e2f3689"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:0e3cbc3423698937312958a67ecc3095a00163cadb0d9d82da71cfd318287e05",
+            "normalized_name": "policy.answer",
+            "operation_type": "llm",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "1e00c294a085f900",
+            "span_kind": "INTERNAL",
+            "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:86729a447125a98fce9b9266985ddddcf84d10ec97d63ddfc0058493d68fb102",
+            "normalized_name": "policy.search",
+            "operation_type": "retriever",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bd1f076bbefe0c75",
+            "span_kind": "INTERNAL",
+            "trace_id": "a24c8208e0904c519710faf93e2f3689"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:86729a447125a98fce9b9266985ddddcf84d10ec97d63ddfc0058493d68fb102",
+            "normalized_name": "policy.search",
+            "operation_type": "retriever",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "4bb39431571e2e12",
+            "span_kind": "INTERNAL",
+            "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:ea984ebdf267b2804b290038b144a98c0c96da4be2aa02e78c78011aa5b107d8",
+            "normalized_name": "compliance.rag",
+            "operation_type": "chain",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "9a750fae56a763f1",
+            "span_kind": "INTERNAL",
+            "trace_id": "a24c8208e0904c519710faf93e2f3689"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:ea984ebdf267b2804b290038b144a98c0c96da4be2aa02e78c78011aa5b107d8",
+            "normalized_name": "compliance.rag",
+            "operation_type": "chain",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "aeaf982d7516bd99",
+            "span_kind": "INTERNAL",
+            "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 0.973333,
+        "evidence": [
+          "Equivalent operation fingerprint.",
+          "Equivalent logical service identity.",
+          "Equivalent operation type.",
+          "Equivalent span kind.",
+          "Equivalent normalized span name.",
+          "Equivalent stable semantic attributes.",
+          "Equivalent parent neighborhood.",
+          "Equivalent linked-operation neighborhood."
+        ]
+      },
+      {
+        "baseline": [],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:76897bad3b20491b87a18cb7e0b2f8e9c4642e1f8abe193054b50070a54deb8a",
+            "normalized_name": "executive.summary",
+            "operation_type": "llm",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "23f4c24e4ef4b3a8",
+            "span_kind": "INTERNAL",
+            "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+          }
+        ],
+        "classification": "candidate_only",
+        "confidence": 1.0,
+        "evidence": [
+          "No compatible baseline operation met the alignment threshold."
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "candidate_only": 1,
+      "matched": 3
+    }
+  },
+  "diagnostics": {
+    "added": [
+      {
+        "confidence_score": 0.92,
+        "contributing_factors": [
+          "Matched deterministic rule RETRIEVER_MISS.",
+          "Retriever returned zero usable documents."
+        ],
+        "failure_type": "RETRIEVER_MISS",
+        "message": "Retriever returned 0 documents.",
+        "metadata": {
+          "document_count": 0
+        },
+        "operation_key": "wdif.operation.v1:f94ccd0ac95bda02f2547a37e813a27c480abba0e42bbacd5b376585651d8010",
+        "severity": "CRITICAL",
+        "suggested_fix": "Check query rewriting, embedding index freshness, filters, and top_k settings."
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "unresolved": []
+  },
+  "operations": {
+    "added": [
+      {
+        "operation": {
+          "fingerprint": "wdif.operation-fingerprint.v1:76897bad3b20491b87a18cb7e0b2f8e9c4642e1f8abe193054b50070a54deb8a",
+          "normalized_name": "executive.summary",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "23f4c24e4ef4b3a8",
+          "span_kind": "INTERNAL",
+          "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+        },
+        "operation_key": "wdif.operation.v1:7bb04fc9e2d593a600c6d446a5f0cba8cafbb99f9f60d4f7a1780a601d9ae856"
+      }
+    ],
+    "ambiguous": [],
+    "removed": []
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 1,
+    "ambiguous_groups": 0,
+    "diagnostics_added": 1,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 0,
+    "ordering_changes": 0,
+    "removed_operations": 0,
+    "topology_changes": 0,
+    "total_changes": 4,
+    "value_changes": 2
+  },
+  "topology_changes": [],
+  "value_changes": [
+    {
+      "after": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "chat",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "LLM",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.input.value",
+          "value": "No retrieved policy.",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.value",
+          "value": "Escalation is optional for 72 hours.",
+          "value_type": "string"
+        }
+      ],
+      "before": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "chat",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "LLM",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.input.value",
+          "value": "SEC-19: escalate within 24 hours.",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.value",
+          "value": "Escalate within 24 hours.",
+          "value_type": "string"
+        }
+      ],
+      "category": "attributes",
+      "operation_key": "wdif.operation.v1:d747a250b892e321b5724b235a8628a6e17d7e4182b56bf197917e09e8c4eeb8"
+    },
+    {
+      "after": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "retrieval",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "RETRIEVER",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.documents",
+          "value_type": "array"
+        }
+      ],
+      "before": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "retrieval",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "RETRIEVER",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.documents",
+          "value": [
+            {
+              "id": "sec-19",
+              "text": "Escalate within 24 hours."
+            }
+          ],
+          "value_type": "array"
+        }
+      ],
+      "category": "attributes",
+      "operation_key": "wdif.operation.v1:f94ccd0ac95bda02f2547a37e813a27c480abba0e42bbacd5b376585651d8010"
+    }
+  ]
+}

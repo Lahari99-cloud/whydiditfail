@@ -1,0 +1,94 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent"
+      },
+      "end_time_unix_nano": 100,
+      "id": "19af5601f0862e63",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "agent.run",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 0,
+      "trace_id": "b7b1cc482bc789cdd474c6616eb69472"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "planning"
+      },
+      "end_time_unix_nano": 20,
+      "id": "a385f04d6a29706f",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "planner.plan",
+      "parent_id": "19af5601f0862e63",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 5,
+      "trace_id": "b7b1cc482bc789cdd474c6616eb69472"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "weather",
+        "result.size": 1
+      },
+      "end_time_unix_nano": 50,
+      "id": "b35a42f0fe9a1987",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "weather.call",
+      "parent_id": "19af5601f0862e63",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 25,
+      "trace_id": "b7b1cc482bc789cdd474c6616eb69472"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "end_time_unix_nano": 95,
+      "id": "942b1b946a655cba",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "model.answer",
+      "parent_id": "19af5601f0862e63",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 55,
+      "trace_id": "b7b1cc482bc789cdd474c6616eb69472"
+    }
+  ]
+}

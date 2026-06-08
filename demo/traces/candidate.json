@@ -1,0 +1,225 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag_workflow",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 250,
+      "end_time_unix_nano": 250000000,
+      "id": "cand-root",
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "support.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "launch-candidate"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER",
+        "retrieval.result_count": 0,
+        "vector.index": "support-prod-v42"
+      },
+      "end_time_ms": 35,
+      "end_time_unix_nano": 35000000,
+      "id": "cand-retrieve",
+      "input": {
+        "query": "Can customer A100 receive a refund?"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "knowledge.retrieve",
+      "output": {
+        "documents": []
+      },
+      "parent_id": "cand-root",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 5,
+      "start_time_unix_nano": 5000000,
+      "trace_id": "launch-candidate"
+    },
+    {
+      "attributes": {
+        "exception.type": "TimeoutError",
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "order_lookup_retry",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 72,
+      "end_time_unix_nano": 72000000,
+      "id": "cand-retry-1",
+      "input": {
+        "order_id": "A100"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "order.lookup.retry",
+      "output": {
+        "error": "timeout"
+      },
+      "parent_id": "cand-root",
+      "resource": {
+        "attributes": {
+          "service.name": "orders-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 38,
+      "start_time_unix_nano": 38000000,
+      "trace_id": "launch-candidate"
+    },
+    {
+      "attributes": {
+        "exception.type": "TimeoutError",
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "order_lookup_retry",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 112,
+      "end_time_unix_nano": 112000000,
+      "id": "cand-retry-2",
+      "input": {
+        "order_id": "A100"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "order.lookup.retry",
+      "output": {
+        "error": "timeout"
+      },
+      "parent_id": "cand-retry-1",
+      "resource": {
+        "attributes": {
+          "service.name": "orders-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 75,
+      "start_time_unix_nano": 75000000,
+      "trace_id": "launch-candidate"
+    },
+    {
+      "attributes": {
+        "exception.type": "TimeoutError",
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "order_lookup_retry",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 152,
+      "end_time_unix_nano": 152000000,
+      "id": "cand-retry-3",
+      "input": {
+        "order_id": "A100"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "order.lookup.retry",
+      "output": {
+        "error": "timeout"
+      },
+      "parent_id": "cand-retry-2",
+      "resource": {
+        "attributes": {
+          "service.name": "orders-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 115,
+      "start_time_unix_nano": 115000000,
+      "trace_id": "launch-candidate"
+    },
+    {
+      "attributes": {
+        "exception.type": "RetryExhausted",
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "order_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 180,
+      "end_time_unix_nano": 180000000,
+      "id": "cand-tool",
+      "input": {
+        "order_id": "A100"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "order.lookup",
+      "output": {
+        "error": "upstream exhausted"
+      },
+      "parent_id": "cand-retry-3",
+      "resource": {
+        "attributes": {
+          "service.name": "orders-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 155,
+      "start_time_unix_nano": 155000000,
+      "trace_id": "launch-candidate"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 245,
+      "end_time_unix_nano": 245000000,
+      "id": "cand-answer",
+      "input": {
+        "value": "Answer from the available context."
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer.generate",
+      "output": {
+        "value": "AcmePremiumCustomer A100 qualifies for an immediate PlatinumRetentionCredit, a manual TreasuryOverride, and a SameDayWireRefund even though no retrieved RefundPolicy, OrderLedger, or PaymentState evidence was available for grounding."
+      },
+      "parent_id": "cand-tool",
+      "resource": {
+        "attributes": {
+          "service.name": "generation-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 190,
+      "start_time_unix_nano": 190000000,
+      "trace_id": "launch-candidate"
+    }
+  ]
+}

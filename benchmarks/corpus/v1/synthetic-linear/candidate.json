@@ -1,0 +1,70 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "end_time_unix_nano": 100,
+      "id": "1440467d90570b15",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "pipeline",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 0,
+      "trace_id": "a2aac31ba56469c4f527977443c1c257"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "step"
+      },
+      "end_time_unix_nano": 20,
+      "id": "697875b0226635b8",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "prepare",
+      "parent_id": "1440467d90570b15",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 10,
+      "trace_id": "a2aac31ba56469c4f527977443c1c257"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "end_time_unix_nano": 90,
+      "id": "13398d7c2ea7bf78",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer",
+      "parent_id": "1440467d90570b15",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 30,
+      "trace_id": "a2aac31ba56469c4f527977443c1c257"
+    }
+  ]
+}

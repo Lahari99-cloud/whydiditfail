@@ -1,0 +1,149 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:30ad8b41",
+            "normalized_name": "agent.run",
+            "operation_type": "agent",
+            "service_identity": {
+              "service.name": "orchestrator"
+            },
+            "span_id": "baseline-root",
+            "span_kind": "INTERNAL",
+            "trace_id": "baseline-trace"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:30ad8b41",
+            "normalized_name": "agent.run",
+            "operation_type": "agent",
+            "service_identity": {
+              "service.name": "orchestrator"
+            },
+            "span_id": "candidate-root",
+            "span_kind": "INTERNAL",
+            "trace_id": "candidate-trace"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "exact operation fingerprint"
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "matched": 1
+    }
+  },
+  "diagnostics": {
+    "added": [],
+    "changed": [
+      {
+        "after": {
+          "severity": "high"
+        },
+        "before": {
+          "severity": "medium"
+        },
+        "operation_key": "wdif.operation-fingerprint.v1:30ad8b41"
+      }
+    ],
+    "removed": [],
+    "unresolved": []
+  },
+  "operations": {
+    "added": [
+      {
+        "fingerprint": "wdif.operation-fingerprint.v1:9fc3f2a7",
+        "normalized_name": "reranker.rank",
+        "operation_type": "reranker",
+        "service_identity": {
+          "service.name": "search-api"
+        },
+        "span_id": "candidate-rerank",
+        "span_kind": "INTERNAL",
+        "trace_id": "candidate-trace"
+      }
+    ],
+    "ambiguous": [
+      {
+        "ambiguity_reason": "duplicate operations have equal semantic evidence and cannot be paired without guessing",
+        "baseline_count": 2,
+        "candidate_count": 2,
+        "fingerprint": "wdif.operation-fingerprint.v1:71d455f0"
+      }
+    ],
+    "removed": []
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [
+    {
+      "after": "concurrent",
+      "baseline_clock_domain": "search-api",
+      "before": "before",
+      "candidate_clock_domain": "search-api",
+      "first_operation_key": "wdif.operation-fingerprint.v1:71d455f0",
+      "second_operation_key": "wdif.operation-fingerprint.v1:54426d90"
+    }
+  ],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 1,
+    "ambiguous_groups": 1,
+    "diagnostics_added": 0,
+    "diagnostics_changed": 1,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 0,
+    "ordering_changes": 1,
+    "removed_operations": 0,
+    "topology_changes": 2,
+    "total_changes": 8,
+    "value_changes": 3
+  },
+  "topology_changes": [
+    {
+      "change": "added",
+      "relation": "child",
+      "source_operation_key": "wdif.operation-fingerprint.v1:30ad8b41",
+      "target_operation_key": "wdif.operation-fingerprint.v1:9fc3f2a7"
+    },
+    {
+      "change": "added",
+      "relation": "link",
+      "source_operation_key": "wdif.operation-fingerprint.v1:9fc3f2a7",
+      "target_operation_key": "wdif.operation-fingerprint.v1:54426d90"
+    }
+  ],
+  "value_changes": [
+    {
+      "after": "ERROR",
+      "before": "OK",
+      "category": "status",
+      "operation_key": "wdif.operation-fingerprint.v1:54426d90"
+    },
+    {
+      "after": "search-api-v2",
+      "before": "search-api",
+      "category": "service",
+      "operation_key": "wdif.operation-fingerprint.v1:71d455f0"
+    },
+    {
+      "after": {
+        "model": "new-model"
+      },
+      "before": {
+        "model": "baseline-model"
+      },
+      "category": "attributes",
+      "operation_key": "wdif.operation-fingerprint.v1:54426d90"
+    }
+  ]
+}

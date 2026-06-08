@@ -1,0 +1,89 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent",
+        "openinference.span.kind": "AGENT"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "297c418df704049e",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "research.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "082a28bc347e335d",
+      "input": {
+        "query": "WDIF release"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "web.search",
+      "output": {
+        "results": 3
+      },
+      "parent_id": "297c418df704049e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "eb3df166d51531de",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "research.answer",
+      "output": {
+        "value": "The release is ready."
+      },
+      "parent_id": "297c418df704049e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+    }
+  ]
+}

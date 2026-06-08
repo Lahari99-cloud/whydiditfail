@@ -1,0 +1,244 @@
+{
+  "case_id": "tool-calling",
+  "category": "tool-calling",
+  "description": "Two distinct tools with similar topology must not collapse.",
+  "distinct_fingerprint_pairs": [
+    {
+      "left_side": "baseline",
+      "left_span_id": "5b9c560110604086",
+      "right_side": "baseline",
+      "right_span_id": "314504083a1fc2b1"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "5b9c560110604086",
+      "right_side": "baseline",
+      "right_span_id": "8265556626667378"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "5b9c560110604086",
+      "right_side": "baseline",
+      "right_span_id": "c9416c874f2b0423"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "5b9c560110604086",
+      "right_side": "candidate",
+      "right_span_id": "e96d24daa5498533"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "5b9c560110604086",
+      "right_side": "candidate",
+      "right_span_id": "94e221c1d25251a8"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "5b9c560110604086",
+      "right_side": "candidate",
+      "right_span_id": "3e53ac2c6a6bfb3f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "314504083a1fc2b1",
+      "right_side": "baseline",
+      "right_span_id": "8265556626667378"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "314504083a1fc2b1",
+      "right_side": "baseline",
+      "right_span_id": "c9416c874f2b0423"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "314504083a1fc2b1",
+      "right_side": "candidate",
+      "right_span_id": "f44a008e5662df2d"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "314504083a1fc2b1",
+      "right_side": "candidate",
+      "right_span_id": "94e221c1d25251a8"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "314504083a1fc2b1",
+      "right_side": "candidate",
+      "right_span_id": "3e53ac2c6a6bfb3f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8265556626667378",
+      "right_side": "baseline",
+      "right_span_id": "c9416c874f2b0423"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8265556626667378",
+      "right_side": "candidate",
+      "right_span_id": "f44a008e5662df2d"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8265556626667378",
+      "right_side": "candidate",
+      "right_span_id": "e96d24daa5498533"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8265556626667378",
+      "right_side": "candidate",
+      "right_span_id": "3e53ac2c6a6bfb3f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "c9416c874f2b0423",
+      "right_side": "candidate",
+      "right_span_id": "f44a008e5662df2d"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "c9416c874f2b0423",
+      "right_side": "candidate",
+      "right_span_id": "e96d24daa5498533"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "c9416c874f2b0423",
+      "right_side": "candidate",
+      "right_span_id": "94e221c1d25251a8"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "f44a008e5662df2d",
+      "right_side": "candidate",
+      "right_span_id": "e96d24daa5498533"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "f44a008e5662df2d",
+      "right_side": "candidate",
+      "right_span_id": "94e221c1d25251a8"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "f44a008e5662df2d",
+      "right_side": "candidate",
+      "right_span_id": "3e53ac2c6a6bfb3f"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "e96d24daa5498533",
+      "right_side": "candidate",
+      "right_span_id": "94e221c1d25251a8"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "e96d24daa5498533",
+      "right_side": "candidate",
+      "right_span_id": "3e53ac2c6a6bfb3f"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "94e221c1d25251a8",
+      "right_side": "candidate",
+      "right_span_id": "3e53ac2c6a6bfb3f"
+    }
+  ],
+  "expected_ambiguous_groups": [],
+  "expected_baseline_only": [],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "total_changes": 2,
+    "value_changes": 2
+  },
+  "expected_group_matches": [],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "root",
+      "baseline_span_id": "5b9c560110604086",
+      "candidate_logical_id": "root",
+      "candidate_span_id": "f44a008e5662df2d"
+    },
+    {
+      "baseline_logical_id": "weather",
+      "baseline_span_id": "314504083a1fc2b1",
+      "candidate_logical_id": "weather",
+      "candidate_span_id": "e96d24daa5498533"
+    },
+    {
+      "baseline_logical_id": "billing",
+      "baseline_span_id": "8265556626667378",
+      "candidate_logical_id": "billing",
+      "candidate_span_id": "94e221c1d25251a8"
+    },
+    {
+      "baseline_logical_id": "final",
+      "baseline_span_id": "c9416c874f2b0423",
+      "candidate_logical_id": "final",
+      "candidate_span_id": "3e53ac2c6a6bfb3f"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "root"
+      ],
+      "baseline_span_ids": [
+        "5b9c560110604086"
+      ],
+      "candidate_logical_ids": [
+        "root"
+      ],
+      "candidate_span_ids": [
+        "f44a008e5662df2d"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "weather"
+      ],
+      "baseline_span_ids": [
+        "314504083a1fc2b1"
+      ],
+      "candidate_logical_ids": [
+        "weather"
+      ],
+      "candidate_span_ids": [
+        "e96d24daa5498533"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "billing"
+      ],
+      "baseline_span_ids": [
+        "8265556626667378"
+      ],
+      "candidate_logical_ids": [
+        "billing"
+      ],
+      "candidate_span_ids": [
+        "94e221c1d25251a8"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "final"
+      ],
+      "baseline_span_ids": [
+        "c9416c874f2b0423"
+      ],
+      "candidate_logical_ids": [
+        "final"
+      ],
+      "candidate_span_ids": [
+        "3e53ac2c6a6bfb3f"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

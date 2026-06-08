@@ -1,0 +1,35 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest_valid": true,
+    "removed": []
+  },
+  "diagnostics": [
+    {
+      "confidence_score": 0.82,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'mcp.tools.call' failed before the agent could use its result.",
+      "metadata": {
+        "error_message": "Invalid params: query must be an object",
+        "error_type": null,
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "21f6c456a95e9701",
+      "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+    }
+  ],
+  "matches_original": true,
+  "schema_version": "wdif.case-study-replay.v1",
+  "side": "candidate",
+  "snapshot_hash_valid": true,
+  "snapshot_id": "broken-mcp-workflow:candidate"
+}

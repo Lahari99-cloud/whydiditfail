@@ -1,0 +1,161 @@
+{
+  "algorithm_version": "wdif.semantic-alignment.v1",
+  "candidate_pairs": [
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:30ad8b41",
+        "normalized_name": "agent.run",
+        "operation_type": "agent",
+        "service_identity": {
+          "service.name": "orchestrator"
+        },
+        "span_id": "baseline-root",
+        "span_kind": "INTERNAL",
+        "trace_id": "baseline-trace"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:30ad8b41",
+        "normalized_name": "agent.run",
+        "operation_type": "agent",
+        "service_identity": {
+          "service.name": "orchestrator"
+        },
+        "span_id": "candidate-root",
+        "span_kind": "INTERNAL",
+        "trace_id": "candidate-trace"
+      },
+      "score": 1.0,
+      "score_components": {
+        "fingerprint": 0.4,
+        "name": 0.1,
+        "operation_type": 0.1,
+        "service_identity": 0.2,
+        "span_kind": 0.05,
+        "stable_attributes": 0.15
+      }
+    }
+  ],
+  "records": [
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:30ad8b41",
+          "normalized_name": "agent.run",
+          "operation_type": "agent",
+          "service_identity": {
+            "service.name": "orchestrator"
+          },
+          "span_id": "baseline-root",
+          "span_kind": "INTERNAL",
+          "trace_id": "baseline-trace"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:30ad8b41",
+          "normalized_name": "agent.run",
+          "operation_type": "agent",
+          "service_identity": {
+            "service.name": "orchestrator"
+          },
+          "span_id": "candidate-root",
+          "span_kind": "INTERNAL",
+          "trace_id": "candidate-trace"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "exact operation fingerprint",
+        "service identity match",
+        "operation type match",
+        "span kind match",
+        "normalized name match"
+      ]
+    },
+    {
+      "ambiguity_reason": "duplicate operations have equal semantic evidence and cannot be paired without guessing",
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:71d455f0",
+          "normalized_name": "retriever.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "service.name": "search-api"
+          },
+          "span_id": "baseline-retrieval-1",
+          "span_kind": "CLIENT",
+          "trace_id": "baseline-trace"
+        },
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:71d455f0",
+          "normalized_name": "retriever.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "service.name": "search-api"
+          },
+          "span_id": "baseline-retrieval-2",
+          "span_kind": "CLIENT",
+          "trace_id": "baseline-trace"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:71d455f0",
+          "normalized_name": "retriever.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "service.name": "search-api"
+          },
+          "span_id": "candidate-retrieval-a",
+          "span_kind": "CLIENT",
+          "trace_id": "candidate-trace"
+        },
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:71d455f0",
+          "normalized_name": "retriever.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "service.name": "search-api"
+          },
+          "span_id": "candidate-retrieval-b",
+          "span_kind": "CLIENT",
+          "trace_id": "candidate-trace"
+        }
+      ],
+      "classification": "ambiguous",
+      "confidence": 0.0,
+      "evidence": [
+        "equal fingerprints",
+        "equal parent and child neighborhoods"
+      ]
+    },
+    {
+      "baseline": [],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:9fc3f2a7",
+          "normalized_name": "reranker.rank",
+          "operation_type": "reranker",
+          "service_identity": {
+            "service.name": "search-api"
+          },
+          "span_id": "candidate-rerank",
+          "span_kind": "INTERNAL",
+          "trace_id": "candidate-trace"
+        }
+      ],
+      "classification": "candidate_only",
+      "confidence": 1.0,
+      "evidence": [
+        "no acceptable baseline match"
+      ]
+    }
+  ],
+  "schema_version": "wdif.alignment.v1",
+  "summary": {
+    "ambiguous": 1,
+    "candidate_only": 1,
+    "matched": 1
+  }
+}

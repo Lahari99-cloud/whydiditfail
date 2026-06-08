@@ -1,31 +1,38 @@
-# WDIF Technical Docs
-
-This directory documents the engineering contracts behind WDIF. The goal is to make every diagnostic explainable, reproducible, and reviewable without depending on an LLM judge.
+# WDIF Documentation
 
 ## Start Here
 
-- [Deterministic Replay Architecture](deterministic-replay.md)
-- [Causal Propagation Model](causal-propagation.md)
-- [Replay Demo](replay-demo.md)
-- [Why Deterministic Replay Matters for Agentic AI Reliability](articles/why-deterministic-replay-matters.md)
-- [Open Research Problems](research-frontiers.md)
-- [Release and Versioning Strategy](versioning.md)
+- [Architecture](architecture.md)
+- [Workflow guide](workflows.md)
+- [Project comparison](comparison.md)
+- [Benchmark methodology](benchmarks.md)
+- [Example outputs](examples/README.md)
+- [Runnable case studies](examples/case-studies/README.md)
 
-## Core Philosophy
+## Versioned Contracts
 
-- Deterministic over probabilistic when a structural signal is available.
-- Evidence over telemetry: traces are raw material, not the final answer.
-- Replayable over ephemeral: every RCA result should be reconstructible later.
-- Causal graphs over flat metrics: incidents propagate across spans and subsystems.
-- Local-first infrastructure: diagnostics should work without API calls or cloud control planes.
-- Governance-aware reliability: policy exits, manifests, and evidence hashes belong in the core path.
+- [EvidenceBundle v2](evidence-v2.md)
+- [Semantic alignment](semantic-alignment.md)
+- [EvidenceDiff v1](evidence-diff.md)
+- [Deterministic replay](deterministic-replay.md)
 
-## Documentation Standards
+## Engineering Context
 
-Technical docs should describe:
+- [Causal propagation model](causal-propagation.md)
+- [Open research problems](research-frontiers.md)
+- [Release and versioning strategy](versioning.md)
+- [Why deterministic replay matters](articles/why-deterministic-replay-matters.md)
 
-- what the subsystem guarantees,
-- what it deliberately does not guarantee,
-- how failures degrade,
-- how replay correctness is preserved,
-- which tests prove the contract.
+## Releases
+
+- [v0.2.0 release draft](releases/v0.2.0-draft.md)
+- [Published release notes](../RELEASE_NOTES.md)
+
+## Project Operations
+
+- [Contributing](../CONTRIBUTING.md)
+- [Security](../SECURITY.md)
+- [License](../LICENSE)
+
+The README is the adoption overview. These documents define the engineering
+contracts and operational boundaries in greater depth.

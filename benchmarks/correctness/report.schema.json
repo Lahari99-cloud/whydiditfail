@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Lahari99-cloud/whydiditfail/benchmarks/correctness/report.schema.json",
+  "title": "WDIF Correctness Benchmark Report",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "runner_version",
+    "corpus",
+    "environment",
+    "configuration",
+    "passed",
+    "metrics",
+    "totals",
+    "cases"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "wdif.benchmark-report.v1"
+    },
+    "runner_version": {
+      "type": "string"
+    },
+    "corpus": {
+      "type": "object",
+      "required": ["schema_version", "seed", "case_count", "sha256"],
+      "properties": {
+        "schema_version": {"const": "wdif.benchmark-corpus.v1"},
+        "seed": {"type": "integer"},
+        "case_count": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+      },
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "object",
+      "required": ["python", "platform"],
+      "additionalProperties": {"type": "string"}
+    },
+    "configuration": {
+      "type": "object",
+      "required": ["order_trials_per_case", "replay_repeats_per_side"],
+      "additionalProperties": {"type": "integer", "minimum": 1}
+    },
+    "passed": {"type": "boolean"},
+    "metrics": {
+      "type": "object",
+      "required": [
+        "alignment_precision",
+        "ambiguity_rate",
+        "false_equivalence_rate",
+        "diff_determinism",
+        "replay_determinism"
+      ],
+      "additionalProperties": {
+        "type": "number",
+        "minimum": 0,
+        "maximum": 1
+      }
+    },
+    "totals": {
+      "type": "object",
+      "additionalProperties": {"type": "integer", "minimum": 0}
+    },
+    "cases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "case_id",
+          "category",
+          "description",
+          "passed",
+          "failures",
+          "counts",
+          "alignment_classifications",
+          "diff_summary",
+          "timings"
+        ]
+      }
+    }
+  },
+  "additionalProperties": false
+}
+

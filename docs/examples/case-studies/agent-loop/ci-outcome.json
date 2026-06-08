@@ -1,0 +1,38 @@
+{
+  "exit_code": 1,
+  "outcome": "failed",
+  "policy": {
+    "mode": "block_when_metric_meets_or_exceeds_threshold",
+    "thresholds": {
+      "ambiguous_groups": 1,
+      "diagnostics_added": 1,
+      "removed_operations": 1
+    }
+  },
+  "schema_version": "wdif.case-study-ci.v1",
+  "summary": {
+    "added_operations": 0,
+    "ambiguous_groups": 1,
+    "diagnostics_added": 0,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 1,
+    "ordering_changes": 0,
+    "removed_operations": 1,
+    "topology_changes": 0,
+    "total_changes": 2,
+    "value_changes": 0
+  },
+  "triggers": [
+    {
+      "actual": 1,
+      "metric": "ambiguous_groups",
+      "threshold": 1
+    },
+    {
+      "actual": 1,
+      "metric": "removed_operations",
+      "threshold": 1
+    }
+  ]
+}

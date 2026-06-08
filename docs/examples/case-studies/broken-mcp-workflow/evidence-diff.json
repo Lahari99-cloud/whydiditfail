@@ -1,0 +1,438 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+          "normalized_name": "mcp.initialize",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "bdb02c797338ded7",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+          "normalized_name": "mcp.initialize",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "fbefb698dc7639ad",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+          "normalized_name": "mcp.workflow",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "565863ff17b9a052",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+          "normalized_name": "mcp.workflow",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "5e11ea4436cb4bfe",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+          "normalized_name": "mcp.tools.call",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "7295dcf563676c1b",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+          "normalized_name": "mcp.tools.call",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "21f6c456a95e9701",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+          "normalized_name": "mcp.tools.list",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "e957f23384818ab0",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+          "normalized_name": "mcp.tools.list",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "4d56f7c662d0da74",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      }
+    ],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+            "normalized_name": "mcp.initialize",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "mcp-client",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bdb02c797338ded7",
+            "span_kind": "INTERNAL",
+            "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+            "normalized_name": "mcp.initialize",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "mcp-client",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "fbefb698dc7639ad",
+            "span_kind": "INTERNAL",
+            "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+            "normalized_name": "mcp.workflow",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "565863ff17b9a052",
+            "span_kind": "INTERNAL",
+            "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+            "normalized_name": "mcp.workflow",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "5e11ea4436cb4bfe",
+            "span_kind": "INTERNAL",
+            "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+            "normalized_name": "mcp.tools.call",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "mcp-client",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "7295dcf563676c1b",
+            "span_kind": "INTERNAL",
+            "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+            "normalized_name": "mcp.tools.call",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "mcp-client",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "21f6c456a95e9701",
+            "span_kind": "INTERNAL",
+            "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+            "normalized_name": "mcp.tools.list",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "mcp-client",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "e957f23384818ab0",
+            "span_kind": "INTERNAL",
+            "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+            "normalized_name": "mcp.tools.list",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "mcp-client",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "4d56f7c662d0da74",
+            "span_kind": "INTERNAL",
+            "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "matched": 4
+    }
+  },
+  "diagnostics": {
+    "added": [
+      {
+        "confidence_score": 0.82,
+        "contributing_factors": [
+          "Matched deterministic rule TOOL_ERROR.",
+          "Tool output matched configured error indicators."
+        ],
+        "failure_type": "TOOL_ERROR",
+        "message": "Tool span 'mcp.tools.call' failed before the agent could use its result.",
+        "metadata": {
+          "error_message": "Invalid params: query must be an object",
+          "error_type": null,
+          "status": null
+        },
+        "operation_key": "wdif.operation.v1:ef98470858eeda050d536d329c06c3cbc9fbfd953973f942d591a1fd9bac2a72",
+        "severity": "CRITICAL",
+        "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely."
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "unresolved": []
+  },
+  "operations": {
+    "added": [],
+    "ambiguous": [],
+    "removed": []
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 0,
+    "ambiguous_groups": 0,
+    "diagnostics_added": 1,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 0,
+    "ordering_changes": 0,
+    "removed_operations": 0,
+    "topology_changes": 0,
+    "total_changes": 4,
+    "value_changes": 3
+  },
+  "topology_changes": [],
+  "value_changes": [
+    {
+      "after": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "execute_tool",
+          "value_type": "string"
+        },
+        {
+          "key": "gen_ai.tool.name",
+          "value": "search_docs",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "TOOL",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.error",
+          "value": "Invalid params: query must be an object",
+          "value_type": "string"
+        }
+      ],
+      "before": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "execute_tool",
+          "value_type": "string"
+        },
+        {
+          "key": "gen_ai.tool.name",
+          "value": "search_docs",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "TOOL",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.content",
+          "value": [
+            {
+              "text": "result",
+              "type": "text"
+            }
+          ],
+          "value_type": "array"
+        }
+      ],
+      "category": "attributes",
+      "operation_key": "wdif.operation.v1:ef98470858eeda050d536d329c06c3cbc9fbfd953973f942d591a1fd9bac2a72"
+    },
+    {
+      "after": [
+        {
+          "attributes": [
+            {
+              "key": "code",
+              "value": -32602,
+              "value_type": "int"
+            }
+          ],
+          "dropped_attributes_count": 0,
+          "name": "mcp.protocol_error"
+        }
+      ],
+      "before": [],
+      "category": "events",
+      "operation_key": "wdif.operation.v1:ef98470858eeda050d536d329c06c3cbc9fbfd953973f942d591a1fd9bac2a72"
+    },
+    {
+      "after": {
+        "code": "ERROR",
+        "message": "JSON-RPC -32602"
+      },
+      "before": null,
+      "category": "status",
+      "operation_key": "wdif.operation.v1:ef98470858eeda050d536d329c06c3cbc9fbfd953973f942d591a1fd9bac2a72"
+    }
+  ]
+}

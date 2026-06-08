@@ -1,0 +1,151 @@
+{
+  "case_id": "synthetic-linear",
+  "category": "synthetic",
+  "description": "Stable three-operation synthetic pipeline.",
+  "distinct_fingerprint_pairs": [
+    {
+      "left_side": "baseline",
+      "left_span_id": "6890b9b9d5e70928",
+      "right_side": "baseline",
+      "right_span_id": "a21fc0525075baf8"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "6890b9b9d5e70928",
+      "right_side": "baseline",
+      "right_span_id": "04a777f7145b953f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "6890b9b9d5e70928",
+      "right_side": "candidate",
+      "right_span_id": "697875b0226635b8"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "6890b9b9d5e70928",
+      "right_side": "candidate",
+      "right_span_id": "13398d7c2ea7bf78"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a21fc0525075baf8",
+      "right_side": "baseline",
+      "right_span_id": "04a777f7145b953f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a21fc0525075baf8",
+      "right_side": "candidate",
+      "right_span_id": "1440467d90570b15"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a21fc0525075baf8",
+      "right_side": "candidate",
+      "right_span_id": "13398d7c2ea7bf78"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "04a777f7145b953f",
+      "right_side": "candidate",
+      "right_span_id": "1440467d90570b15"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "04a777f7145b953f",
+      "right_side": "candidate",
+      "right_span_id": "697875b0226635b8"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "1440467d90570b15",
+      "right_side": "candidate",
+      "right_span_id": "697875b0226635b8"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "1440467d90570b15",
+      "right_side": "candidate",
+      "right_span_id": "13398d7c2ea7bf78"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "697875b0226635b8",
+      "right_side": "candidate",
+      "right_span_id": "13398d7c2ea7bf78"
+    }
+  ],
+  "expected_ambiguous_groups": [],
+  "expected_baseline_only": [],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "total_changes": 0
+  },
+  "expected_group_matches": [],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "root",
+      "baseline_span_id": "6890b9b9d5e70928",
+      "candidate_logical_id": "root",
+      "candidate_span_id": "1440467d90570b15"
+    },
+    {
+      "baseline_logical_id": "prepare",
+      "baseline_span_id": "a21fc0525075baf8",
+      "candidate_logical_id": "prepare",
+      "candidate_span_id": "697875b0226635b8"
+    },
+    {
+      "baseline_logical_id": "answer",
+      "baseline_span_id": "04a777f7145b953f",
+      "candidate_logical_id": "answer",
+      "candidate_span_id": "13398d7c2ea7bf78"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "root"
+      ],
+      "baseline_span_ids": [
+        "6890b9b9d5e70928"
+      ],
+      "candidate_logical_ids": [
+        "root"
+      ],
+      "candidate_span_ids": [
+        "1440467d90570b15"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "prepare"
+      ],
+      "baseline_span_ids": [
+        "a21fc0525075baf8"
+      ],
+      "candidate_logical_ids": [
+        "prepare"
+      ],
+      "candidate_span_ids": [
+        "697875b0226635b8"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "answer"
+      ],
+      "baseline_span_ids": [
+        "04a777f7145b953f"
+      ],
+      "candidate_logical_ids": [
+        "answer"
+      ],
+      "candidate_span_ids": [
+        "13398d7c2ea7bf78"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

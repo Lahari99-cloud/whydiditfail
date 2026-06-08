@@ -1,0 +1,152 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag_workflow",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 140,
+      "end_time_unix_nano": 140000000,
+      "id": "base-root",
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "support.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "launch-baseline"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER",
+        "retrieval.result_count": 5,
+        "vector.index": "support-prod-v41"
+      },
+      "end_time_ms": 35,
+      "end_time_unix_nano": 35000000,
+      "id": "base-retrieve",
+      "input": {
+        "query": "Can customer A100 receive a refund?"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "knowledge.retrieve",
+      "output": {
+        "documents": [
+          {
+            "id": "refund-policy",
+            "score": 0.92,
+            "text": "Refund Policy states grounded answers require retrieved evidence."
+          },
+          {
+            "id": "order-ledger",
+            "score": 0.88,
+            "text": "Order Ledger confirms order A100 was delivered."
+          },
+          {
+            "id": "payment-state",
+            "score": 0.84,
+            "text": "Payment State confirms the payment capture succeeded."
+          },
+          {
+            "id": "support-macro",
+            "score": 0.81,
+            "text": "Support Macro says cite the refund policy and order ledger."
+          },
+          {
+            "id": "risk-note",
+            "score": 0.78,
+            "text": "Risk Note says do not answer if retrieval is empty."
+          }
+        ]
+      },
+      "parent_id": "base-root",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 5,
+      "start_time_unix_nano": 5000000,
+      "trace_id": "launch-baseline"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "order_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 62,
+      "end_time_unix_nano": 62000000,
+      "id": "base-tool",
+      "input": {
+        "order_id": "A100"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "order.lookup",
+      "output": {
+        "payment": "captured",
+        "status": "delivered"
+      },
+      "parent_id": "base-root",
+      "resource": {
+        "attributes": {
+          "service.name": "orders-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 40,
+      "start_time_unix_nano": 40000000,
+      "trace_id": "launch-baseline"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 135,
+      "end_time_unix_nano": 135000000,
+      "id": "base-answer",
+      "input": {
+        "value": "Use refund-policy, order-ledger, and payment-state."
+      },
+      "instrumentation_scope": {
+        "name": "wdif.launch-demo",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer.generate",
+      "output": {
+        "value": "Refund Policy and Order Ledger evidence support a grounded response: order A100 was delivered, payment capture succeeded, and the customer can receive the documented refund path with cited evidence."
+      },
+      "parent_id": "base-root",
+      "resource": {
+        "attributes": {
+          "service.name": "generation-api",
+          "service.namespace": "launch-demo"
+        }
+      },
+      "start_time_ms": 70,
+      "start_time_unix_nano": 70000000,
+      "trace_id": "launch-baseline"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 92,
+      "end_time_unix_nano": 92000000,
+      "id": "5e43df7926c3bd18",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "support.rag",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "3c526aa6e3050a9456b345e2a6c89cc6"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER",
+        "retrieval.result_count": 0,
+        "vector.index": "support-v43"
+      },
+      "end_time_ms": 32,
+      "end_time_unix_nano": 32000000,
+      "id": "a06b371228a17218",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "knowledge.search",
+      "output": {
+        "documents": []
+      },
+      "parent_id": "5e43df7926c3bd18",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval-api",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 5,
+      "start_time_unix_nano": 5000000,
+      "trace_id": "3c526aa6e3050a9456b345e2a6c89cc6"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 88,
+      "end_time_unix_nano": 88000000,
+      "id": "039d97a99aa7b92d",
+      "input": {
+        "value": "Answer from available context."
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer.generate",
+      "output": {
+        "value": "Refund timing depends on the account."
+      },
+      "parent_id": "5e43df7926c3bd18",
+      "resource": {
+        "attributes": {
+          "service.name": "generation-api",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 36,
+      "start_time_unix_nano": 36000000,
+      "trace_id": "3c526aa6e3050a9456b345e2a6c89cc6"
+    }
+  ]
+}

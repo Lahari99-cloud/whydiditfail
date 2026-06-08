@@ -1,0 +1,25 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "search"
+      },
+      "id": "525ae4ac74cc9b27",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "search",
+      "parent_id": "bd207a31e3425aec",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "066ff310966a9ebbd4f0622cbdc18f34"
+    }
+  ]
+}

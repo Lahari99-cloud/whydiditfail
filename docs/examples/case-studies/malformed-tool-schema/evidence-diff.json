@@ -1,0 +1,297 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:7a4510bc0833e1b9c8ad9629b6b5f5f822be4fc22c9230c94abee439cbfd6162",
+          "normalized_name": "crm.customer.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "bd06c6b42f800a0b",
+          "span_kind": "INTERNAL",
+          "trace_id": "07cf010ee96b39464140a72dd719f549"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:7a4510bc0833e1b9c8ad9629b6b5f5f822be4fc22c9230c94abee439cbfd6162",
+          "normalized_name": "crm.customer.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "d9bb954f28bc91ba",
+          "span_kind": "INTERNAL",
+          "trace_id": "64e2cf773a442e967e878fd17192ca5c"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:cb370a8a47c7a7729257a85a6f901b32be9eda50f2691e30b570db17fb83ad96",
+          "normalized_name": "crm.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "33c8ca2c7c32fa46",
+          "span_kind": "INTERNAL",
+          "trace_id": "07cf010ee96b39464140a72dd719f549"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:cb370a8a47c7a7729257a85a6f901b32be9eda50f2691e30b570db17fb83ad96",
+          "normalized_name": "crm.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "6709a85c0d22edd8",
+          "span_kind": "INTERNAL",
+          "trace_id": "64e2cf773a442e967e878fd17192ca5c"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      }
+    ],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:7a4510bc0833e1b9c8ad9629b6b5f5f822be4fc22c9230c94abee439cbfd6162",
+            "normalized_name": "crm.customer.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bd06c6b42f800a0b",
+            "span_kind": "INTERNAL",
+            "trace_id": "07cf010ee96b39464140a72dd719f549"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:7a4510bc0833e1b9c8ad9629b6b5f5f822be4fc22c9230c94abee439cbfd6162",
+            "normalized_name": "crm.customer.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "d9bb954f28bc91ba",
+            "span_kind": "INTERNAL",
+            "trace_id": "64e2cf773a442e967e878fd17192ca5c"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:cb370a8a47c7a7729257a85a6f901b32be9eda50f2691e30b570db17fb83ad96",
+            "normalized_name": "crm.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "33c8ca2c7c32fa46",
+            "span_kind": "INTERNAL",
+            "trace_id": "07cf010ee96b39464140a72dd719f549"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:cb370a8a47c7a7729257a85a6f901b32be9eda50f2691e30b570db17fb83ad96",
+            "normalized_name": "crm.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "6709a85c0d22edd8",
+            "span_kind": "INTERNAL",
+            "trace_id": "64e2cf773a442e967e878fd17192ca5c"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "matched": 2
+    }
+  },
+  "diagnostics": {
+    "added": [
+      {
+        "confidence_score": 0.82,
+        "contributing_factors": [
+          "Matched deterministic rule TOOL_ERROR.",
+          "Tool output matched configured error indicators."
+        ],
+        "failure_type": "TOOL_ERROR",
+        "message": "Tool span 'crm.customer.lookup' failed before the agent could use its result.",
+        "metadata": {
+          "error_message": "customer must be object",
+          "error_type": null,
+          "status": null
+        },
+        "operation_key": "wdif.operation.v1:942cbae6a47a7086da1822ee2eabd9d44890d9ba4c567ff6eba87e4d564b6a4d",
+        "severity": "CRITICAL",
+        "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely."
+      }
+    ],
+    "changed": [],
+    "removed": [],
+    "unresolved": []
+  },
+  "operations": {
+    "added": [],
+    "ambiguous": [],
+    "removed": []
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 0,
+    "ambiguous_groups": 0,
+    "diagnostics_added": 1,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 0,
+    "ordering_changes": 0,
+    "removed_operations": 0,
+    "topology_changes": 0,
+    "total_changes": 4,
+    "value_changes": 3
+  },
+  "topology_changes": [],
+  "value_changes": [
+    {
+      "after": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "execute_tool",
+          "value_type": "string"
+        },
+        {
+          "key": "gen_ai.tool.name",
+          "value": "customer_lookup",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "TOOL",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.input.customer",
+          "value": "cus-7",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.error",
+          "value": "customer must be object",
+          "value_type": "string"
+        }
+      ],
+      "before": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "execute_tool",
+          "value_type": "string"
+        },
+        {
+          "key": "gen_ai.tool.name",
+          "value": "customer_lookup",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "TOOL",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.input.customer",
+          "value": {
+            "id": "cus-7"
+          },
+          "value_type": "kvlist"
+        },
+        {
+          "key": "wdif.output.name",
+          "value": "Ada",
+          "value_type": "string"
+        }
+      ],
+      "category": "attributes",
+      "operation_key": "wdif.operation.v1:942cbae6a47a7086da1822ee2eabd9d44890d9ba4c567ff6eba87e4d564b6a4d"
+    },
+    {
+      "after": [
+        {
+          "attributes": [
+            {
+              "key": "exception.type",
+              "value": "ValidationError",
+              "value_type": "string"
+            }
+          ],
+          "dropped_attributes_count": 0,
+          "name": "exception"
+        }
+      ],
+      "before": [],
+      "category": "events",
+      "operation_key": "wdif.operation.v1:942cbae6a47a7086da1822ee2eabd9d44890d9ba4c567ff6eba87e4d564b6a4d"
+    },
+    {
+      "after": {
+        "code": "ERROR",
+        "message": "schema validation failed"
+      },
+      "before": null,
+      "category": "status",
+      "operation_key": "wdif.operation.v1:942cbae6a47a7086da1822ee2eabd9d44890d9ba4c567ff6eba87e4d564b6a4d"
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "case_id": "agent-plan-execute",
+  "category": "agent",
+  "description": "Planner, tool execution, observation, and final answer with outcome drift.",
+  "distinct_fingerprint_pairs": [
+    {
+      "left_side": "baseline",
+      "left_span_id": "19af5601f0862e63",
+      "right_side": "baseline",
+      "right_span_id": "a385f04d6a29706f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "19af5601f0862e63",
+      "right_side": "baseline",
+      "right_span_id": "b35a42f0fe9a1987"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "19af5601f0862e63",
+      "right_side": "baseline",
+      "right_span_id": "942b1b946a655cba"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "19af5601f0862e63",
+      "right_side": "candidate",
+      "right_span_id": "3371c495042e301a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "19af5601f0862e63",
+      "right_side": "candidate",
+      "right_span_id": "a35c09a433b2a2e9"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "19af5601f0862e63",
+      "right_side": "candidate",
+      "right_span_id": "cc81a9cfce091d8f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a385f04d6a29706f",
+      "right_side": "baseline",
+      "right_span_id": "b35a42f0fe9a1987"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a385f04d6a29706f",
+      "right_side": "baseline",
+      "right_span_id": "942b1b946a655cba"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a385f04d6a29706f",
+      "right_side": "candidate",
+      "right_span_id": "a67a66346124947c"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a385f04d6a29706f",
+      "right_side": "candidate",
+      "right_span_id": "a35c09a433b2a2e9"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a385f04d6a29706f",
+      "right_side": "candidate",
+      "right_span_id": "cc81a9cfce091d8f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "b35a42f0fe9a1987",
+      "right_side": "baseline",
+      "right_span_id": "942b1b946a655cba"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "b35a42f0fe9a1987",
+      "right_side": "candidate",
+      "right_span_id": "a67a66346124947c"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "b35a42f0fe9a1987",
+      "right_side": "candidate",
+      "right_span_id": "3371c495042e301a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "b35a42f0fe9a1987",
+      "right_side": "candidate",
+      "right_span_id": "cc81a9cfce091d8f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "942b1b946a655cba",
+      "right_side": "candidate",
+      "right_span_id": "a67a66346124947c"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "942b1b946a655cba",
+      "right_side": "candidate",
+      "right_span_id": "3371c495042e301a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "942b1b946a655cba",
+      "right_side": "candidate",
+      "right_span_id": "a35c09a433b2a2e9"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "a67a66346124947c",
+      "right_side": "candidate",
+      "right_span_id": "3371c495042e301a"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "a67a66346124947c",
+      "right_side": "candidate",
+      "right_span_id": "a35c09a433b2a2e9"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "a67a66346124947c",
+      "right_side": "candidate",
+      "right_span_id": "cc81a9cfce091d8f"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "3371c495042e301a",
+      "right_side": "candidate",
+      "right_span_id": "a35c09a433b2a2e9"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "3371c495042e301a",
+      "right_side": "candidate",
+      "right_span_id": "cc81a9cfce091d8f"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "a35c09a433b2a2e9",
+      "right_side": "candidate",
+      "right_span_id": "cc81a9cfce091d8f"
+    }
+  ],
+  "expected_ambiguous_groups": [],
+  "expected_baseline_only": [],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "total_changes": 2,
+    "value_changes": 2
+  },
+  "expected_group_matches": [],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "agent",
+      "baseline_span_id": "19af5601f0862e63",
+      "candidate_logical_id": "agent",
+      "candidate_span_id": "a67a66346124947c"
+    },
+    {
+      "baseline_logical_id": "plan",
+      "baseline_span_id": "a385f04d6a29706f",
+      "candidate_logical_id": "plan",
+      "candidate_span_id": "3371c495042e301a"
+    },
+    {
+      "baseline_logical_id": "tool",
+      "baseline_span_id": "b35a42f0fe9a1987",
+      "candidate_logical_id": "tool",
+      "candidate_span_id": "a35c09a433b2a2e9"
+    },
+    {
+      "baseline_logical_id": "answer",
+      "baseline_span_id": "942b1b946a655cba",
+      "candidate_logical_id": "answer",
+      "candidate_span_id": "cc81a9cfce091d8f"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "agent"
+      ],
+      "baseline_span_ids": [
+        "19af5601f0862e63"
+      ],
+      "candidate_logical_ids": [
+        "agent"
+      ],
+      "candidate_span_ids": [
+        "a67a66346124947c"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "plan"
+      ],
+      "baseline_span_ids": [
+        "a385f04d6a29706f"
+      ],
+      "candidate_logical_ids": [
+        "plan"
+      ],
+      "candidate_span_ids": [
+        "3371c495042e301a"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "tool"
+      ],
+      "baseline_span_ids": [
+        "b35a42f0fe9a1987"
+      ],
+      "candidate_logical_ids": [
+        "tool"
+      ],
+      "candidate_span_ids": [
+        "a35c09a433b2a2e9"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "answer"
+      ],
+      "baseline_span_ids": [
+        "942b1b946a655cba"
+      ],
+      "candidate_logical_ids": [
+        "answer"
+      ],
+      "candidate_span_ids": [
+        "cc81a9cfce091d8f"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

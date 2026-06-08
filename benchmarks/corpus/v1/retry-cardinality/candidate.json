@@ -1,0 +1,106 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent"
+      },
+      "id": "b0de1ba7d948488a",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "91f0a431eb822ded2506e7b95863c8e2"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "search"
+      },
+      "id": "bbf213d3169e3e96",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "tool.call",
+      "parent_id": "b0de1ba7d948488a",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "91f0a431eb822ded2506e7b95863c8e2"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "search"
+      },
+      "id": "27baede98bf45ff9",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "tool.call",
+      "parent_id": "b0de1ba7d948488a",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "91f0a431eb822ded2506e7b95863c8e2"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "step"
+      },
+      "id": "fafb336c643488f1",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "retry.audit",
+      "parent_id": "b0de1ba7d948488a",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "91f0a431eb822ded2506e7b95863c8e2"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "step"
+      },
+      "id": "898a70ea2f15d5e6",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "retry.audit",
+      "parent_id": "b0de1ba7d948488a",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "91f0a431eb822ded2506e7b95863c8e2"
+    }
+  ]
+}

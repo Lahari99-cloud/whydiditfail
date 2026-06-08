@@ -1,5 +1,14 @@
 # Release Notes
 
+## Draft: v0.2.0 Evidence Regression Engine
+
+Draft release notes for the public-adoption milestone live in
+[docs/releases/v0.2.0-draft.md](docs/releases/v0.2.0-draft.md).
+
+The draft covers EvidenceBundle v2, semantic alignment, EvidenceDiff,
+deterministic output contracts, known limitations, and adoption-facing
+documentation work required before tagging.
+
 ## v0.1.0: Deterministic Replay Foundation
 
 This release establishes WDIF as deterministic causal diagnostics infrastructure for production AI traces.

@@ -1,0 +1,33 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest_valid": true,
+    "removed": []
+  },
+  "diagnostics": [
+    {
+      "confidence_score": 0.92,
+      "contributing_factors": [
+        "Matched deterministic rule RETRIEVER_MISS.",
+        "Retriever returned zero usable documents."
+      ],
+      "failure_type": "RETRIEVER_MISS",
+      "message": "Retriever returned 0 documents.",
+      "metadata": {
+        "document_count": 0
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Check query rewriting, embedding index freshness, filters, and top_k settings.",
+      "target_span_id": "a06b371228a17218",
+      "trace_id": "3c526aa6e3050a9456b345e2a6c89cc6"
+    }
+  ],
+  "matches_original": true,
+  "schema_version": "wdif.case-study-replay.v1",
+  "side": "candidate",
+  "snapshot_hash_valid": true,
+  "snapshot_id": "rag-retrieval-regression:candidate"
+}

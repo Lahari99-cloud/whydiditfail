@@ -12,6 +12,9 @@ from rich.table import Table
 from wdif.config import ConfigError, load_config
 from wdif.core.runner import run_batch, run_staged_batch
 from wdif.engine import DiagnosticEngine
+from wdif.evidence import EvidenceBundle
+from wdif.alignment import align_evidence
+from wdif.evidence_diff import diff_evidence
 from wdif.export import render_aggregate_html
 from wdif.ingestion import DeadLetterQueue, TraceStagingBuffer, read_json_stream
 from wdif.parser import OpenInferenceParser
@@ -293,34 +296,75 @@ def replay(
         raise typer.Exit(1)
 
 
+@app.command()
+def align(
+    baseline: Path = typer.Argument(..., exists=True, readable=True, help="Baseline .wdif snapshot."),
+    candidate: Path = typer.Argument(..., exists=True, readable=True, help="Candidate .wdif snapshot."),
+    json_output: bool = typer.Option(False, "--json", help="Emit machine-readable alignment."),
+    output: Optional[Path] = typer.Option(None, "--output", "-o", help="Write canonical alignment JSON."),
+):
+    """Semantically align operations across two .wdif snapshots."""
+
+    result = align_evidence(
+        _evidence_bundle_from_snapshot(baseline),
+        _evidence_bundle_from_snapshot(candidate),
+    )
+    payload = result.canonical_dict()
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_bytes(result.canonical_bytes())
+    if json_output:
+        console.print_json(data=payload)
+        return
+    _render_summary_panel("WDIF Semantic Alignment", payload["summary"])
+
+
 @app.command("diff")
 def diff_command(
     before: Path = typer.Argument(..., exists=True, readable=True, help="Earlier .wdif snapshot."),
     after: Path = typer.Argument(..., exists=True, readable=True, help="Later .wdif snapshot."),
     json_output: bool = typer.Option(False, "--json", help="Emit machine-readable diff."),
+    output: Optional[Path] = typer.Option(None, "--output", "-o", help="Write canonical EvidenceDiff JSON."),
+    evidence: bool = typer.Option(False, "--evidence", help="Use the EvidenceDiff v1 structural comparison."),
 ):
-    """Diff two evidence snapshots for RCA and propagation regressions."""
+    """Diff two snapshots using the stable v0.1 diagnostic contract."""
 
     before_snapshot = EvidenceSnapshotEngine.load_snapshot(before)
     after_snapshot = EvidenceSnapshotEngine.load_snapshot(after)
-    result = diff_snapshots(before_snapshot, after_snapshot)
-    if json_output:
-        console.print_json(data=result)
+    if not evidence:
+        result = diff_snapshots(before_snapshot, after_snapshot)
+        if json_output:
+            console.print_json(data=result)
+            return
+        console.print(
+            Panel(
+                f"[bold]Trace IDs match:[/bold] {result['trace_id_matches']}\n"
+                f"[bold]Before hash valid:[/bold] {result['snapshot_a_hash_valid']}\n"
+                f"[bold]After hash valid:[/bold] {result['snapshot_b_hash_valid']}\n"
+                f"[bold]Before manifest valid:[/bold] {result['snapshot_a_manifest_valid']}\n"
+                f"[bold]After manifest valid:[/bold] {result['snapshot_b_manifest_valid']}\n"
+                f"[bold]Diagnostic changes:[/bold] {result['diagnostic_diff']['changed_count']}\n"
+                f"[bold]Propagation depth delta:[/bold] {result['propagation_depth']['delta']}",
+                title="WDIF Snapshot Diff",
+                border_style="cyan",
+            )
+        )
         return
 
-    console.print(
-        Panel(
-            f"[bold]Trace IDs match:[/bold] {result['trace_id_matches']}\n"
-            f"[bold]Before hash valid:[/bold] {result['snapshot_a_hash_valid']}\n"
-            f"[bold]After hash valid:[/bold] {result['snapshot_b_hash_valid']}\n"
-            f"[bold]Before manifest valid:[/bold] {result['snapshot_a_manifest_valid']}\n"
-            f"[bold]After manifest valid:[/bold] {result['snapshot_b_manifest_valid']}\n"
-            f"[bold]Diagnostic changes:[/bold] {result['diagnostic_diff']['changed_count']}\n"
-            f"[bold]Propagation depth delta:[/bold] {result['propagation_depth']['delta']}",
-            title="WDIF Snapshot Diff",
-            border_style="cyan",
-        )
+    structural = diff_evidence(
+        _evidence_bundle_from_snapshot(before),
+        _evidence_bundle_from_snapshot(after),
+        baseline_diagnostics=before_snapshot.diagnostics,
+        candidate_diagnostics=after_snapshot.diagnostics,
     )
+    payload = structural.canonical_dict()
+    if output:
+        output.parent.mkdir(parents=True, exist_ok=True)
+        output.write_bytes(structural.canonical_bytes())
+    if json_output:
+        console.print_json(data=payload)
+        return
+    _render_summary_panel("WDIF EvidenceDiff", payload["summary"])
 
 
 @app.command()
@@ -426,6 +470,27 @@ def _load_config_or_exit(config_file: Optional[Path]):
     except ConfigError as exc:
         console.print(f"[red]Invalid wdif config:[/red] {exc}")
         raise typer.Exit(64) from exc
+
+
+def _evidence_bundle_from_snapshot(snapshot_file: Path) -> EvidenceBundle:
+    snapshot = EvidenceSnapshotEngine.load_snapshot(snapshot_file)
+    embedded = snapshot.metadata.get("evidence_bundle_v2")
+    if isinstance(embedded, dict):
+        return EvidenceBundle.from_canonical_dict(embedded)
+    return EvidenceBundle.from_trace_roots(snapshot.deserialize_roots())
+
+
+def _render_summary_panel(title: str, summary: dict[str, int]) -> None:
+    console.print(
+        Panel(
+            "\n".join(
+                f"[bold]{key}:[/bold] {summary[key]}"
+                for key in sorted(summary)
+            ),
+            title=title,
+            border_style="cyan",
+        )
+    )
 
 
 def _print_span(span, indent: int = 0) -> None:

@@ -1,0 +1,43 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest_valid": true,
+    "removed": []
+  },
+  "diagnostics": [
+    {
+      "confidence_score": 0.827,
+      "contributing_factors": [
+        "Matched deterministic rule CONTEXT_STUFFING.",
+        "Prompt uses 1.47x configured context budget."
+      ],
+      "failure_type": "CONTEXT_STUFFING",
+      "message": "Prompt uses 12001 tokens against a 8192-token diagnostic budget.",
+      "metadata": {
+        "max_context_tokens": 8192,
+        "prompt_tokens": 12001,
+        "token_count_mode": "exact",
+        "tokenizer_backend": "tiktoken",
+        "tokenizer_fidelity": "configured",
+        "tokenizer_model_name": null,
+        "tokenizer_name": "cl100k_base",
+        "tokenizer_provider": "tiktoken",
+        "tokenizer_route": null,
+        "tokenizer_warning": null,
+        "usage_ratio": 1.465
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Reduce retrieved chunk count, compress context, or reserve explicit budget for instructions and the final user question.",
+      "target_span_id": "6dd3bf9963425b29",
+      "trace_id": "7494f790ed9f7085dd43189f1ffe3ce3"
+    }
+  ],
+  "matches_original": true,
+  "schema_version": "wdif.case-study-replay.v1",
+  "side": "candidate",
+  "snapshot_hash_valid": true,
+  "snapshot_id": "context-explosion:candidate"
+}

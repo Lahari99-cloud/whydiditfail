@@ -1,0 +1,16 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest_valid": true,
+    "removed": []
+  },
+  "diagnostics": [],
+  "matches_original": true,
+  "schema_version": "wdif.case-study-replay.v1",
+  "side": "baseline",
+  "snapshot_hash_valid": true,
+  "snapshot_id": "rag-retrieval-regression:baseline"
+}

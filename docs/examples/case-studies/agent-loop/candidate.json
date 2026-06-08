@@ -1,0 +1,189 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent",
+        "openinference.span.kind": "AGENT"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "263f316fc1f7c77e",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "research.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 18,
+      "end_time_unix_nano": 18000000,
+      "id": "b323bc703b5a1ff1",
+      "input": {
+        "query": "WDIF release"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "web.search",
+      "output": {
+        "results": 3
+      },
+      "parent_id": "263f316fc1f7c77e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 10,
+      "start_time_unix_nano": 10000000,
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 28,
+      "end_time_unix_nano": 28000000,
+      "id": "51b8980b41bd9ecb",
+      "input": {
+        "query": "WDIF release"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "web.search",
+      "output": {
+        "results": 3
+      },
+      "parent_id": "263f316fc1f7c77e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 20,
+      "start_time_unix_nano": 20000000,
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 38,
+      "end_time_unix_nano": 38000000,
+      "id": "bc39c42a3678c1be",
+      "input": {
+        "query": "WDIF release"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "web.search",
+      "output": {
+        "results": 3
+      },
+      "parent_id": "263f316fc1f7c77e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 30,
+      "start_time_unix_nano": 30000000,
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 48,
+      "end_time_unix_nano": 48000000,
+      "id": "32f71c1dd3bfd721",
+      "input": {
+        "query": "WDIF release"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "web.search",
+      "output": {
+        "results": 3
+      },
+      "parent_id": "263f316fc1f7c77e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 40,
+      "start_time_unix_nano": 40000000,
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 58,
+      "end_time_unix_nano": 58000000,
+      "id": "bf788bdc8b147058",
+      "input": {
+        "query": "WDIF release"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "web.search",
+      "output": {
+        "results": 3
+      },
+      "parent_id": "263f316fc1f7c77e",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 50,
+      "start_time_unix_nano": 50000000,
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    }
+  ]
+}

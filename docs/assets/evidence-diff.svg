@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="720" viewBox="0 0 1180 720" role="img" aria-labelledby="title desc">
+  <title id="title">WDIF EvidenceDiff example output</title>
+  <desc id="desc">A terminal-style screenshot showing deterministic EvidenceDiff summary, changed topology, ambiguous operations, and CI status.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/>
+      <stop offset="1" stop-color="#020617"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity=".45"/>
+    </filter>
+    <style>
+      .heading { font: 700 30px Inter, Arial, sans-serif; fill: #f8fafc; }
+      .sub { font: 400 15px Inter, Arial, sans-serif; fill: #cbd5e1; }
+      .chrome { fill: #0f172a; stroke: #334155; stroke-width: 1.5; rx: 22; filter: url(#shadow); }
+      .bar { fill: #1e293b; rx: 22; }
+      .dot-red { fill: #ef4444; }
+      .dot-yellow { fill: #f59e0b; }
+      .dot-green { fill: #22c55e; }
+      .mono { font: 400 17px "Cascadia Mono", "SFMono-Regular", Consolas, monospace; fill: #dbeafe; }
+      .mono-dim { font: 400 17px "Cascadia Mono", "SFMono-Regular", Consolas, monospace; fill: #94a3b8; }
+      .mono-green { font: 400 17px "Cascadia Mono", "SFMono-Regular", Consolas, monospace; fill: #86efac; }
+      .mono-yellow { font: 400 17px "Cascadia Mono", "SFMono-Regular", Consolas, monospace; fill: #fde68a; }
+      .mono-red { font: 400 17px "Cascadia Mono", "SFMono-Regular", Consolas, monospace; fill: #fca5a5; }
+      .pill { font: 700 13px Inter, Arial, sans-serif; fill: #e2e8f0; }
+    </style>
+  </defs>
+  <rect width="1180" height="720" fill="url(#bg)"/>
+  <circle cx="1060" cy="100" r="190" fill="#2563eb" opacity=".12"/>
+  <circle cx="120" cy="640" r="220" fill="#7c3aed" opacity=".12"/>
+  <text x="70" y="78" class="heading">EvidenceDiff: CI-ready structural regression artifact</text>
+  <text x="70" y="106" class="sub">Machine-readable output preserves ambiguity and reports topology, ordering, service, scope, attribute, event, status, and diagnostic changes.</text>
+  <rect x="70" y="145" width="1040" height="500" class="chrome"/>
+  <rect x="70" y="145" width="1040" height="54" class="bar"/>
+  <circle cx="100" cy="172" r="8" class="dot-red"/>
+  <circle cx="126" cy="172" r="8" class="dot-yellow"/>
+  <circle cx="152" cy="172" r="8" class="dot-green"/>
+  <text x="190" y="178" class="mono-dim">reports/evidence-diff.json</text>
+  <text x="102" y="244" class="mono">{</text>
+  <text x="132" y="278" class="mono">"schema_version": "wdif.evidence-diff.v1",</text>
+  <text x="132" y="312" class="mono">"algorithm_version": "evidence-diff-v1",</text>
+  <text x="132" y="346" class="mono">"summary": {</text>
+  <text x="168" y="380" class="mono-green">"removed_operations": 0,</text>
+  <text x="168" y="414" class="mono-yellow">"added_operations": 1,</text>
+  <text x="168" y="448" class="mono-yellow">"topology_changes": 2,</text>
+  <text x="168" y="482" class="mono-yellow">"ordering_changes": 1,</text>
+  <text x="168" y="516" class="mono-red">"ambiguous_groups": 1</text>
+  <text x="132" y="550" class="mono">},</text>
+  <text x="132" y="584" class="mono-dim">"changes": ["operation_added", "parent_changed", "link_added", ...]</text>
+  <text x="102" y="618" class="mono">}</text>
+  <rect x="765" y="252" width="250" height="48" fill="#14532d" stroke="#22c55e" stroke-width="1" rx="24"/>
+  <text x="807" y="282" class="pill">BYTE-STABLE OUTPUT</text>
+  <rect x="765" y="326" width="250" height="48" fill="#451a03" stroke="#f59e0b" stroke-width="1" rx="24"/>
+  <text x="804" y="356" class="pill">AMBIGUITY PRESERVED</text>
+  <rect x="765" y="400" width="250" height="48" fill="#1e1b4b" stroke="#818cf8" stroke-width="1" rx="24"/>
+  <text x="810" y="430" class="pill">NO CAUSAL GUESSING</text>
+  <rect x="765" y="474" width="250" height="48" fill="#1e293b" stroke="#64748b" stroke-width="1" rx="24"/>
+  <text x="830" y="504" class="pill">CI ARTIFACT</text>
+</svg>

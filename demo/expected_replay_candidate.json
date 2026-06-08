@@ -1,0 +1,468 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest": {
+      "valid": true
+    },
+    "removed": []
+  },
+  "matches_original": true,
+  "original_diagnostics": [
+    {
+      "confidence_score": 0.99,
+      "contributing_factors": [
+        "Matched deterministic rule RETRIEVER_MISS.",
+        "Retriever returned zero usable documents.",
+        "Same trace also triggered: TOOL_ERROR, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "RETRIEVER_MISS",
+      "message": "Retriever returned 0 documents.",
+      "metadata": {
+        "causal_chain": [
+          "RETRIEVER_MISS@cand-retrieve"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "document_count": 0
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Check query rewriting, embedding index freshness, filters, and top_k settings.",
+      "target_span_id": "cand-retrieve",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup.retry' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-1"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "timeout",
+        "error_type": "TimeoutError",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-retry-1",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup.retry' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-2"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "timeout",
+        "error_type": "TimeoutError",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-retry-2",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup.retry' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-3"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "timeout",
+        "error_type": "TimeoutError",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-retry-3",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-tool"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "upstream exhausted",
+        "error_type": "RetryExhausted",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-tool",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.84,
+      "contributing_factors": [
+        "Matched deterministic rule UNGROUNDED_ANSWER.",
+        "Substantial answer was emitted without attached retrieval evidence.",
+        "Same trace also triggered: RETRIEVER_MISS, TOOL_ERROR.",
+        "Causal propagation evidence: RETRIEVER_MISS@cand-retrieve -> TOOL_ERROR@cand-retry-1 -> TOOL_ERROR@cand-retry-2 -> TOOL_ERROR@cand-retry-3 -> TOOL_ERROR@cand-tool -> UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "UNGROUNDED_ANSWER",
+      "message": "LLM produced a substantial answer without retriever evidence attached to the span.",
+      "metadata": {
+        "answer_chars": 233,
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-1",
+          "UNGROUNDED_ANSWER@cand-answer"
+        ],
+        "causal_downstream_failure_types": [],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 1,
+        "causal_role": "downstream_effect",
+        "causal_upstream_failure_types": [
+          "RETRIEVER_MISS",
+          "TOOL_ERROR"
+        ],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        }
+      },
+      "severity": "WARNING",
+      "suggested_fix": "Attach retrieved documents to the LLM span or require citation-grounded generation.",
+      "target_span_id": "cand-answer",
+      "trace_id": "launch-candidate"
+    }
+  ],
+  "replay_diagnostics": [
+    {
+      "confidence_score": 0.99,
+      "contributing_factors": [
+        "Matched deterministic rule RETRIEVER_MISS.",
+        "Retriever returned zero usable documents.",
+        "Same trace also triggered: TOOL_ERROR, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "RETRIEVER_MISS",
+      "message": "Retriever returned 0 documents.",
+      "metadata": {
+        "causal_chain": [
+          "RETRIEVER_MISS@cand-retrieve"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "document_count": 0
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Check query rewriting, embedding index freshness, filters, and top_k settings.",
+      "target_span_id": "cand-retrieve",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup.retry' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-1"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "timeout",
+        "error_type": "TimeoutError",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-retry-1",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup.retry' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-2"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "timeout",
+        "error_type": "TimeoutError",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-retry-2",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup.retry' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-3"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "timeout",
+        "error_type": "TimeoutError",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-retry-3",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.9,
+      "contributing_factors": [
+        "Matched deterministic rule TOOL_ERROR.",
+        "Tool output matched configured error indicators.",
+        "Same trace also triggered: RETRIEVER_MISS, UNGROUNDED_ANSWER.",
+        "Likely upstream cause for: UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "TOOL_ERROR",
+      "message": "Tool span 'order.lookup' failed before the agent could use its result.",
+      "metadata": {
+        "causal_chain": [
+          "TOOL_ERROR@cand-tool"
+        ],
+        "causal_downstream_failure_types": [
+          "UNGROUNDED_ANSWER"
+        ],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 0,
+        "causal_role": "primary_root_cause",
+        "causal_upstream_failure_types": [],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        },
+        "error_message": "upstream exhausted",
+        "error_type": "RetryExhausted",
+        "status": null
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+      "target_span_id": "cand-tool",
+      "trace_id": "launch-candidate"
+    },
+    {
+      "confidence_score": 0.84,
+      "contributing_factors": [
+        "Matched deterministic rule UNGROUNDED_ANSWER.",
+        "Substantial answer was emitted without attached retrieval evidence.",
+        "Same trace also triggered: RETRIEVER_MISS, TOOL_ERROR.",
+        "Causal propagation evidence: RETRIEVER_MISS@cand-retrieve -> TOOL_ERROR@cand-retry-1 -> TOOL_ERROR@cand-retry-2 -> TOOL_ERROR@cand-retry-3 -> TOOL_ERROR@cand-tool -> UNGROUNDED_ANSWER@cand-answer."
+      ],
+      "failure_type": "UNGROUNDED_ANSWER",
+      "message": "LLM produced a substantial answer without retriever evidence attached to the span.",
+      "metadata": {
+        "answer_chars": 233,
+        "causal_chain": [
+          "TOOL_ERROR@cand-retry-1",
+          "UNGROUNDED_ANSWER@cand-answer"
+        ],
+        "causal_downstream_failure_types": [],
+        "causal_edge_reasons": [
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom",
+          "upstream structural failure occurred before downstream LLM/context symptom"
+        ],
+        "causal_propagation_depth": 1,
+        "causal_role": "downstream_effect",
+        "causal_upstream_failure_types": [
+          "RETRIEVER_MISS",
+          "TOOL_ERROR"
+        ],
+        "co_occurring_failure_types": {
+          "RETRIEVER_MISS": 1,
+          "TOOL_ERROR": 4,
+          "UNGROUNDED_ANSWER": 1
+        }
+      },
+      "severity": "WARNING",
+      "suggested_fix": "Attach retrieved documents to the LLM span or require citation-grounded generation.",
+      "target_span_id": "cand-answer",
+      "trace_id": "launch-candidate"
+    }
+  ],
+  "replay_duration_ms": 0,
+  "snapshot_hash_valid": true,
+  "snapshot_id": "launch-demo:candidate"
+}
