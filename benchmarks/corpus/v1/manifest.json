@@ -1,0 +1,77 @@
+{
+  "case_count": 10,
+  "cases": [
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 3,
+      "case_id": "synthetic-linear",
+      "category": "synthetic",
+      "path": "synthetic-linear"
+    },
+    {
+      "baseline_spans": 4,
+      "candidate_spans": 4,
+      "case_id": "agent-plan-execute",
+      "category": "agent",
+      "path": "agent-plan-execute"
+    },
+    {
+      "baseline_spans": 4,
+      "candidate_spans": 4,
+      "case_id": "tool-calling",
+      "category": "tool-calling",
+      "path": "tool-calling"
+    },
+    {
+      "baseline_spans": 5,
+      "candidate_spans": 6,
+      "case_id": "rag-pipeline",
+      "category": "rag",
+      "path": "rag-pipeline"
+    },
+    {
+      "baseline_spans": 4,
+      "candidate_spans": 5,
+      "case_id": "retry-cardinality",
+      "category": "retry",
+      "path": "retry-cardinality"
+    },
+    {
+      "baseline_spans": 4,
+      "candidate_spans": 4,
+      "case_id": "fanout-fanin",
+      "category": "fan-out-fan-in",
+      "path": "fanout-fanin"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 2,
+      "case_id": "partial-timestamps",
+      "category": "partial-trace",
+      "path": "partial-timestamps"
+    },
+    {
+      "baseline_spans": 1,
+      "candidate_spans": 1,
+      "case_id": "missing-parent",
+      "category": "missing-parent",
+      "path": "missing-parent"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 3,
+      "case_id": "randomized-identifiers",
+      "category": "span-id-randomization",
+      "path": "randomized-identifiers"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 3,
+      "case_id": "topology-mutation",
+      "category": "topology-mutation",
+      "path": "topology-mutation"
+    }
+  ],
+  "schema_version": "wdif.benchmark-corpus.v1",
+  "seed": 20260607
+}

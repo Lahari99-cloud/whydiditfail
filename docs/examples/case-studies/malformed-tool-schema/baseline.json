@@ -1,0 +1,63 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent",
+        "openinference.span.kind": "AGENT"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "33c8ca2c7c32fa46",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "crm.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "07cf010ee96b39464140a72dd719f549"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "customer_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "bd06c6b42f800a0b",
+      "input": {
+        "customer": {
+          "id": "cus-7"
+        }
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "crm.customer.lookup",
+      "output": {
+        "name": "Ada"
+      },
+      "parent_id": "33c8ca2c7c32fa46",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "07cf010ee96b39464140a72dd719f549"
+    }
+  ]
+}

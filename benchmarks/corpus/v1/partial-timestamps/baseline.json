@@ -1,0 +1,64 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "id": "af92fa767958b4ef",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "workflow",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "efd1daf20e1b88114d9be12bfe177e66"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval"
+      },
+      "id": "ed5d09a46851becb",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "retrieve",
+      "parent_id": "af92fa767958b4ef",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "efd1daf20e1b88114d9be12bfe177e66"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "c1129d160d69d71c",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer",
+      "parent_id": "af92fa767958b4ef",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "efd1daf20e1b88114d9be12bfe177e66"
+    }
+  ]
+}

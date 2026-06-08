@@ -1,0 +1,97 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "27333e47375ac5fe",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "legal.rag",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER",
+        "retrieval.result_count": 3,
+        "vector.index": "legal-v9"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "beedcd942f7c1288",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "legal.search",
+      "output": {
+        "documents": [
+          {
+            "id": "contract-18"
+          },
+          {
+            "id": "contract-9"
+          },
+          {
+            "id": "contract-22"
+          }
+        ]
+      },
+      "parent_id": "27333e47375ac5fe",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "5e8be2cfaaf6c464",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "legal.answer",
+      "output": {
+        "value": "Clause 18 controls termination."
+      },
+      "parent_id": "27333e47375ac5fe",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+    }
+  ]
+}

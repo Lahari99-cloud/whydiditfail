@@ -1,0 +1,48 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "end_time_unix_nano": 30,
+      "id": "8ebc64c855e4f6e2",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "workflow",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 0,
+      "trace_id": "416df6afae3db295ee6923a25c98ad7b"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval"
+      },
+      "end_time_unix_nano": 20,
+      "id": "fb1fe55075d54eea",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "retrieve",
+      "parent_id": "8ebc64c855e4f6e2",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "start_time_unix_nano": 5,
+      "trace_id": "416df6afae3db295ee6923a25c98ad7b"
+    }
+  ]
+}

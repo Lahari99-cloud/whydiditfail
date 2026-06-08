@@ -1,0 +1,111 @@
+{
+  "case_id": "partial-timestamps",
+  "category": "partial-trace",
+  "description": "A partial candidate export drops a downstream operation and retains incomplete timing.",
+  "distinct_fingerprint_pairs": [
+    {
+      "left_side": "baseline",
+      "left_span_id": "af92fa767958b4ef",
+      "right_side": "baseline",
+      "right_span_id": "ed5d09a46851becb"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "af92fa767958b4ef",
+      "right_side": "baseline",
+      "right_span_id": "c1129d160d69d71c"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "af92fa767958b4ef",
+      "right_side": "candidate",
+      "right_span_id": "fb1fe55075d54eea"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "ed5d09a46851becb",
+      "right_side": "baseline",
+      "right_span_id": "c1129d160d69d71c"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "ed5d09a46851becb",
+      "right_side": "candidate",
+      "right_span_id": "8ebc64c855e4f6e2"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "c1129d160d69d71c",
+      "right_side": "candidate",
+      "right_span_id": "8ebc64c855e4f6e2"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "c1129d160d69d71c",
+      "right_side": "candidate",
+      "right_span_id": "fb1fe55075d54eea"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "8ebc64c855e4f6e2",
+      "right_side": "candidate",
+      "right_span_id": "fb1fe55075d54eea"
+    }
+  ],
+  "expected_ambiguous_groups": [],
+  "expected_baseline_only": [
+    "c1129d160d69d71c"
+  ],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "ordering_changes": 1,
+    "removed_operations": 1,
+    "total_changes": 2
+  },
+  "expected_group_matches": [],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "root",
+      "baseline_span_id": "af92fa767958b4ef",
+      "candidate_logical_id": "root",
+      "candidate_span_id": "8ebc64c855e4f6e2"
+    },
+    {
+      "baseline_logical_id": "retrieve",
+      "baseline_span_id": "ed5d09a46851becb",
+      "candidate_logical_id": "retrieve",
+      "candidate_span_id": "fb1fe55075d54eea"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "root"
+      ],
+      "baseline_span_ids": [
+        "af92fa767958b4ef"
+      ],
+      "candidate_logical_ids": [
+        "root"
+      ],
+      "candidate_span_ids": [
+        "8ebc64c855e4f6e2"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "retrieve"
+      ],
+      "baseline_span_ids": [
+        "ed5d09a46851becb"
+      ],
+      "candidate_logical_ids": [
+        "retrieve"
+      ],
+      "candidate_span_ids": [
+        "fb1fe55075d54eea"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

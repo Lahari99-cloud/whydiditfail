@@ -1,0 +1,96 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "id": "705ab638202ee938",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "workflow",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "3811b2107632978362d588001c0b146d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web"
+      },
+      "id": "172d21db3ee4fc08",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "search.web",
+      "parent_id": "705ab638202ee938",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "3811b2107632978362d588001c0b146d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "database"
+      },
+      "id": "29d8bc3264525c54",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "search.db",
+      "parent_id": "705ab638202ee938",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "3811b2107632978362d588001c0b146d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "be715d483c0d9076",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "links": [
+        {
+          "span_id": "172d21db3ee4fc08",
+          "trace_id": "3811b2107632978362d588001c0b146d"
+        },
+        {
+          "span_id": "29d8bc3264525c54",
+          "trace_id": "3811b2107632978362d588001c0b146d"
+        }
+      ],
+      "name": "synthesize",
+      "parent_id": "705ab638202ee938",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "3811b2107632978362d588001c0b146d"
+    }
+  ]
+}

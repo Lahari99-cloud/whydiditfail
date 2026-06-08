@@ -1,0 +1,173 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent",
+        "openinference.span.kind": "AGENT"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "233a6ae7b6cfc84d",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "billing.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "payment_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 40,
+      "end_time_unix_nano": 40000000,
+      "id": "da246911ff8410d7",
+      "input": {
+        "invoice_id": "inv-204"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "payment.lookup",
+      "output": {
+        "error": "deadline exceeded"
+      },
+      "parent_id": "233a6ae7b6cfc84d",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 25,
+      "start_time_unix_nano": 25000000,
+      "status": {
+        "code": "ERROR",
+        "message": "deadline exceeded"
+      },
+      "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "payment_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 60,
+      "end_time_unix_nano": 60000000,
+      "id": "fbe15632c9e46a32",
+      "input": {
+        "invoice_id": "inv-204"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "payment.lookup",
+      "output": {
+        "error": "deadline exceeded"
+      },
+      "parent_id": "233a6ae7b6cfc84d",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 45,
+      "start_time_unix_nano": 45000000,
+      "status": {
+        "code": "ERROR",
+        "message": "deadline exceeded"
+      },
+      "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "payment_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 80,
+      "end_time_unix_nano": 80000000,
+      "id": "f2eba5af139bfcf3",
+      "input": {
+        "invoice_id": "inv-204"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "payment.lookup",
+      "output": {
+        "error": "deadline exceeded"
+      },
+      "parent_id": "233a6ae7b6cfc84d",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 65,
+      "start_time_unix_nano": 65000000,
+      "status": {
+        "code": "ERROR",
+        "message": "deadline exceeded"
+      },
+      "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "payment_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 100,
+      "end_time_unix_nano": 100000000,
+      "id": "af223195b54104dd",
+      "input": {
+        "invoice_id": "inv-204"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "payment.lookup",
+      "output": {
+        "error": "deadline exceeded"
+      },
+      "parent_id": "233a6ae7b6cfc84d",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 85,
+      "start_time_unix_nano": 85000000,
+      "status": {
+        "code": "ERROR",
+        "message": "deadline exceeded"
+      },
+      "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+    }
+  ]
+}

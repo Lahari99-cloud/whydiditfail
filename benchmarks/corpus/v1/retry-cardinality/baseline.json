@@ -1,0 +1,85 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent"
+      },
+      "id": "4138be9c88d37ba7",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "529330b3b4de44c1ddac55a11afabfe6"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "search"
+      },
+      "id": "8da9ad6c0e1a446f",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "tool.call",
+      "parent_id": "4138be9c88d37ba7",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "529330b3b4de44c1ddac55a11afabfe6"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "step"
+      },
+      "id": "ae2a95cba373ff69",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "retry.audit",
+      "parent_id": "4138be9c88d37ba7",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "529330b3b4de44c1ddac55a11afabfe6"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "step"
+      },
+      "id": "0207dfc5e4e5cb85",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "retry.audit",
+      "parent_id": "4138be9c88d37ba7",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "529330b3b4de44c1ddac55a11afabfe6"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "e6bdfb11db5eca29",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "legal.rag",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER",
+        "retrieval.result_count": 3,
+        "vector.index": "legal-v8"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "274980804bccbf99",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "legal.search",
+      "output": {
+        "documents": [
+          {
+            "id": "contract-4"
+          },
+          {
+            "id": "contract-7"
+          },
+          {
+            "id": "contract-9"
+          }
+        ]
+      },
+      "parent_id": "e6bdfb11db5eca29",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "45b5ae553138bedb",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "legal.answer",
+      "output": {
+        "value": "Clause 4 controls termination."
+      },
+      "parent_id": "e6bdfb11db5eca29",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+    }
+  ]
+}

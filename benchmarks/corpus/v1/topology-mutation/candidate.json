@@ -1,0 +1,64 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "id": "66de4094c63e25fb",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "rag",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "51ccf537a3685e9435f328c1881d4658"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval"
+      },
+      "id": "f2d511adf77ea23a",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "search",
+      "parent_id": "66de4094c63e25fb",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "51ccf537a3685e9435f328c1881d4658"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "c92a3f157b9ddb64",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer",
+      "parent_id": "f2d511adf77ea23a",
+      "resource": {
+        "attributes": {
+          "service.name": "generation",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "51ccf537a3685e9435f328c1881d4658"
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+{
+  "case_id": "topology-mutation",
+  "category": "topology-mutation",
+  "description": "The answer operation moves below retrieval without changing identity.",
+  "distinct_fingerprint_pairs": [
+    {
+      "left_side": "baseline",
+      "left_span_id": "a166e5e9dd1dfc75",
+      "right_side": "baseline",
+      "right_span_id": "45ae1e311c15937c"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a166e5e9dd1dfc75",
+      "right_side": "baseline",
+      "right_span_id": "a04e7cdfee415d81"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a166e5e9dd1dfc75",
+      "right_side": "candidate",
+      "right_span_id": "f2d511adf77ea23a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a166e5e9dd1dfc75",
+      "right_side": "candidate",
+      "right_span_id": "c92a3f157b9ddb64"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "45ae1e311c15937c",
+      "right_side": "baseline",
+      "right_span_id": "a04e7cdfee415d81"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "45ae1e311c15937c",
+      "right_side": "candidate",
+      "right_span_id": "66de4094c63e25fb"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "45ae1e311c15937c",
+      "right_side": "candidate",
+      "right_span_id": "c92a3f157b9ddb64"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a04e7cdfee415d81",
+      "right_side": "candidate",
+      "right_span_id": "66de4094c63e25fb"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "a04e7cdfee415d81",
+      "right_side": "candidate",
+      "right_span_id": "f2d511adf77ea23a"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "66de4094c63e25fb",
+      "right_side": "candidate",
+      "right_span_id": "f2d511adf77ea23a"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "66de4094c63e25fb",
+      "right_side": "candidate",
+      "right_span_id": "c92a3f157b9ddb64"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "f2d511adf77ea23a",
+      "right_side": "candidate",
+      "right_span_id": "c92a3f157b9ddb64"
+    }
+  ],
+  "expected_ambiguous_groups": [],
+  "expected_baseline_only": [],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "topology_changes": 2,
+    "total_changes": 2
+  },
+  "expected_group_matches": [],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "root",
+      "baseline_span_id": "a166e5e9dd1dfc75",
+      "candidate_logical_id": "root",
+      "candidate_span_id": "66de4094c63e25fb"
+    },
+    {
+      "baseline_logical_id": "retrieve",
+      "baseline_span_id": "45ae1e311c15937c",
+      "candidate_logical_id": "retrieve",
+      "candidate_span_id": "f2d511adf77ea23a"
+    },
+    {
+      "baseline_logical_id": "answer",
+      "baseline_span_id": "a04e7cdfee415d81",
+      "candidate_logical_id": "answer",
+      "candidate_span_id": "c92a3f157b9ddb64"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "root"
+      ],
+      "baseline_span_ids": [
+        "a166e5e9dd1dfc75"
+      ],
+      "candidate_logical_ids": [
+        "root"
+      ],
+      "candidate_span_ids": [
+        "66de4094c63e25fb"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "retrieve"
+      ],
+      "baseline_span_ids": [
+        "45ae1e311c15937c"
+      ],
+      "candidate_logical_ids": [
+        "retrieve"
+      ],
+      "candidate_span_ids": [
+        "f2d511adf77ea23a"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "answer"
+      ],
+      "baseline_span_ids": [
+        "a04e7cdfee415d81"
+      ],
+      "candidate_logical_ids": [
+        "answer"
+      ],
+      "candidate_span_ids": [
+        "c92a3f157b9ddb64"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

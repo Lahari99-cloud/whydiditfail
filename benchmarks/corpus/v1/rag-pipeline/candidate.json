@@ -1,0 +1,124 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "id": "213cc3468a18202e",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "rag.query",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "4cf192f3b631c5af95c01136c71941f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "embedding"
+      },
+      "id": "23e905b3547ac0cb",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "embed.query",
+      "parent_id": "213cc3468a18202e",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "4cf192f3b631c5af95c01136c71941f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval"
+      },
+      "id": "e2d9828e7008e605",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "vector.search",
+      "parent_id": "213cc3468a18202e",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "4cf192f3b631c5af95c01136c71941f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "reranking"
+      },
+      "id": "1af68de7414ea9d1",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "rerank.documents",
+      "parent_id": "213cc3468a18202e",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "4cf192f3b631c5af95c01136c71941f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "258a370e1994b081",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "generate.answer",
+      "parent_id": "213cc3468a18202e",
+      "resource": {
+        "attributes": {
+          "service.name": "generation",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "4cf192f3b631c5af95c01136c71941f7"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "validation"
+      },
+      "id": "f8068de838a124c3",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "validate.citations",
+      "parent_id": "213cc3468a18202e",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "4cf192f3b631c5af95c01136c71941f7"
+    }
+  ]
+}

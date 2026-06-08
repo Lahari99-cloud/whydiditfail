@@ -1,0 +1,548 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:7edd35b4e6d6a1031a625b6455575c888d471b9e807dee06b1334cd6f20d9099",
+          "normalized_name": "research.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "297c418df704049e",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:7edd35b4e6d6a1031a625b6455575c888d471b9e807dee06b1334cd6f20d9099",
+          "normalized_name": "research.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "263f316fc1f7c77e",
+          "span_kind": "INTERNAL",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "score": 0.933333,
+        "score_components": {
+          "child_neighborhood": 0.16666666666666666,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "082a28bc347e335d",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "32f71c1dd3bfd721",
+          "span_kind": "INTERNAL",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "082a28bc347e335d",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "51b8980b41bd9ecb",
+          "span_kind": "INTERNAL",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "082a28bc347e335d",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "b323bc703b5a1ff1",
+          "span_kind": "INTERNAL",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "082a28bc347e335d",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "bc39c42a3678c1be",
+          "span_kind": "INTERNAL",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "082a28bc347e335d",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+          "normalized_name": "web.search",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "bf788bdc8b147058",
+          "span_kind": "INTERNAL",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      }
+    ],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:7edd35b4e6d6a1031a625b6455575c888d471b9e807dee06b1334cd6f20d9099",
+            "normalized_name": "research.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "297c418df704049e",
+            "span_kind": "INTERNAL",
+            "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:7edd35b4e6d6a1031a625b6455575c888d471b9e807dee06b1334cd6f20d9099",
+            "normalized_name": "research.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "263f316fc1f7c77e",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 0.933333,
+        "evidence": [
+          "Equivalent operation fingerprint.",
+          "Equivalent logical service identity.",
+          "Equivalent operation type.",
+          "Equivalent span kind.",
+          "Equivalent normalized span name.",
+          "Equivalent stable semantic attributes.",
+          "Equivalent parent neighborhood.",
+          "Equivalent linked-operation neighborhood."
+        ]
+      },
+      {
+        "ambiguity_reason": "Equivalent operation group changed cardinality; individual correspondence is undefined.",
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "082a28bc347e335d",
+            "span_kind": "INTERNAL",
+            "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "32f71c1dd3bfd721",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "51b8980b41bd9ecb",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "b323bc703b5a1ff1",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bc39c42a3678c1be",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bf788bdc8b147058",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          }
+        ],
+        "classification": "group_matched",
+        "confidence": 1.0,
+        "evidence": [
+          "All operations share an exact operation fingerprint.",
+          "All operations share an equivalent structural neighborhood.",
+          "No timestamps or source order were used to assign occurrence identity."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:a4b7c179da78110a61a86baa931de813c4b77e5553116a54eec3b9479dd47880",
+            "normalized_name": "research.answer",
+            "operation_type": "llm",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "eb3df166d51531de",
+            "span_kind": "INTERNAL",
+            "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+          }
+        ],
+        "candidate": [],
+        "classification": "baseline_only",
+        "confidence": 1.0,
+        "evidence": [
+          "No compatible candidate operation met the alignment threshold."
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "baseline_only": 1,
+      "group_matched": 1,
+      "matched": 1
+    }
+  },
+  "diagnostics": {
+    "added": [],
+    "changed": [],
+    "removed": [],
+    "unresolved": [
+      {
+        "diagnostic": {
+          "confidence_score": 0.88,
+          "contributing_factors": [
+            "Matched deterministic rule AGENT_LOOP.",
+            "Repeated identical action signature 5 time(s)."
+          ],
+          "failure_type": "AGENT_LOOP",
+          "message": "Repeated agent/tool call pattern detected 5 times: TOOL:web.search:{'query': 'WDIF release'}.",
+          "metadata": {
+            "repeat_count": 5,
+            "signature": "TOOL:web.search:{'query': 'WDIF release'}"
+          },
+          "severity": "CRITICAL",
+          "suggested_fix": "Add max-iteration guards, persist tool results in state, and stop retrying when tool inputs are unchanged.",
+          "target_span_id": "b323bc703b5a1ff1",
+          "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+        },
+        "reason": "ambiguous_operation",
+        "side": "candidate"
+      }
+    ]
+  },
+  "operations": {
+    "added": [],
+    "ambiguous": [
+      {
+        "ambiguity_reason": "Equivalent operation group changed cardinality; individual correspondence is undefined.",
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "082a28bc347e335d",
+            "span_kind": "INTERNAL",
+            "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "32f71c1dd3bfd721",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "51b8980b41bd9ecb",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "b323bc703b5a1ff1",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bc39c42a3678c1be",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:849dbc1bab12935e12603fb229de5e613a212df3854deeb78b3bdd1b04328b28",
+            "normalized_name": "web.search",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "bf788bdc8b147058",
+            "span_kind": "INTERNAL",
+            "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+          }
+        ],
+        "classification": "group_matched",
+        "confidence": 1.0,
+        "evidence": [
+          "All operations share an exact operation fingerprint.",
+          "All operations share an equivalent structural neighborhood.",
+          "No timestamps or source order were used to assign occurrence identity."
+        ]
+      }
+    ],
+    "removed": [
+      {
+        "operation": {
+          "fingerprint": "wdif.operation-fingerprint.v1:a4b7c179da78110a61a86baa931de813c4b77e5553116a54eec3b9479dd47880",
+          "normalized_name": "research.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "eb3df166d51531de",
+          "span_kind": "INTERNAL",
+          "trace_id": "f80f37128dc46f2acec5cf1002112b03"
+        },
+        "operation_key": "wdif.operation.v1:85218b7967ce45e2cad6fee8eb885f50be9159ee0ffa00755735593c115dcdb2"
+      }
+    ]
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 0,
+    "ambiguous_groups": 1,
+    "diagnostics_added": 0,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 1,
+    "ordering_changes": 0,
+    "removed_operations": 1,
+    "topology_changes": 0,
+    "total_changes": 2,
+    "value_changes": 0
+  },
+  "topology_changes": [],
+  "value_changes": []
+}

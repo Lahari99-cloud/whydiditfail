@@ -4,6 +4,7 @@ import json
 from typing import Any
 
 from wdif.ingestion import DeadLetterQueue, TraceStagingBuffer, is_single_span, read_json_stream
+from wdif.evidence import EvidenceBundle
 from wdif.models import SpanType, TraceSpan
 
 
@@ -40,6 +41,11 @@ class OpenInferenceParser:
             return self.parse_raw_spans(self._flatten_otlp_spans(payload))
 
         return self.parse_raw_spans([payload])
+
+    def parse_evidence_bundle(self, payload: Any) -> EvidenceBundle:
+        """Parse lossless v2 evidence without changing the legacy TraceSpan path."""
+
+        return EvidenceBundle.from_payload(payload)
 
     def parse_raw_spans(self, raw_spans: list[dict[str, Any]]) -> list[TraceSpan]:
         span_map: dict[str, TraceSpan] = {}

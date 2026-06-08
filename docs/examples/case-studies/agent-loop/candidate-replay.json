@@ -1,0 +1,34 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest_valid": true,
+    "removed": []
+  },
+  "diagnostics": [
+    {
+      "confidence_score": 0.88,
+      "contributing_factors": [
+        "Matched deterministic rule AGENT_LOOP.",
+        "Repeated identical action signature 5 time(s)."
+      ],
+      "failure_type": "AGENT_LOOP",
+      "message": "Repeated agent/tool call pattern detected 5 times: TOOL:web.search:{'query': 'WDIF release'}.",
+      "metadata": {
+        "repeat_count": 5,
+        "signature": "TOOL:web.search:{'query': 'WDIF release'}"
+      },
+      "severity": "CRITICAL",
+      "suggested_fix": "Add max-iteration guards, persist tool results in state, and stop retrying when tool inputs are unchanged.",
+      "target_span_id": "b323bc703b5a1ff1",
+      "trace_id": "081fcb4ba02cf791d1b02e7cd16224eb"
+    }
+  ],
+  "matches_original": true,
+  "schema_version": "wdif.case-study-replay.v1",
+  "side": "candidate",
+  "snapshot_hash_valid": true,
+  "snapshot_id": "agent-loop:candidate"
+}

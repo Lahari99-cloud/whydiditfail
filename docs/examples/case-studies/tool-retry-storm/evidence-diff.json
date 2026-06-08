@@ -1,0 +1,560 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "09d4d02dd93450ab",
+          "span_kind": "INTERNAL",
+          "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "af223195b54104dd",
+          "span_kind": "INTERNAL",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "09d4d02dd93450ab",
+          "span_kind": "INTERNAL",
+          "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "da246911ff8410d7",
+          "span_kind": "INTERNAL",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "09d4d02dd93450ab",
+          "span_kind": "INTERNAL",
+          "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "f2eba5af139bfcf3",
+          "span_kind": "INTERNAL",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "09d4d02dd93450ab",
+          "span_kind": "INTERNAL",
+          "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+          "normalized_name": "payment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "fbe15632c9e46a32",
+          "span_kind": "INTERNAL",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:64c6b5c214a020ca1080f5074912b8ab711173fa2cb8815301070fc23d608493",
+          "normalized_name": "billing.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "0d1c64c538c9908b",
+          "span_kind": "INTERNAL",
+          "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:64c6b5c214a020ca1080f5074912b8ab711173fa2cb8815301070fc23d608493",
+          "normalized_name": "billing.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "233a6ae7b6cfc84d",
+          "span_kind": "INTERNAL",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "score": 0.94,
+        "score_components": {
+          "child_neighborhood": 0.25,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      }
+    ],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:64c6b5c214a020ca1080f5074912b8ab711173fa2cb8815301070fc23d608493",
+            "normalized_name": "billing.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "0d1c64c538c9908b",
+            "span_kind": "INTERNAL",
+            "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:64c6b5c214a020ca1080f5074912b8ab711173fa2cb8815301070fc23d608493",
+            "normalized_name": "billing.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "233a6ae7b6cfc84d",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 0.94,
+        "evidence": [
+          "Equivalent operation fingerprint.",
+          "Equivalent logical service identity.",
+          "Equivalent operation type.",
+          "Equivalent span kind.",
+          "Equivalent normalized span name.",
+          "Equivalent stable semantic attributes.",
+          "Equivalent parent neighborhood.",
+          "Equivalent linked-operation neighborhood."
+        ]
+      },
+      {
+        "ambiguity_reason": "Equivalent operation group changed cardinality; individual correspondence is undefined.",
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "09d4d02dd93450ab",
+            "span_kind": "INTERNAL",
+            "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "af223195b54104dd",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "da246911ff8410d7",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "f2eba5af139bfcf3",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "fbe15632c9e46a32",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          }
+        ],
+        "classification": "group_matched",
+        "confidence": 1.0,
+        "evidence": [
+          "All operations share an exact operation fingerprint.",
+          "All operations share an equivalent structural neighborhood.",
+          "No timestamps or source order were used to assign occurrence identity."
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "group_matched": 1,
+      "matched": 1
+    }
+  },
+  "diagnostics": {
+    "added": [],
+    "changed": [],
+    "removed": [],
+    "unresolved": [
+      {
+        "diagnostic": {
+          "confidence_score": 0.86,
+          "contributing_factors": [
+            "Matched deterministic rule TOOL_ERROR.",
+            "Tool output matched configured error indicators.",
+            "Same trace also triggered: AGENT_LOOP."
+          ],
+          "failure_type": "TOOL_ERROR",
+          "message": "Tool span 'payment.lookup' failed before the agent could use its result.",
+          "metadata": {
+            "co_occurring_failure_types": {
+              "AGENT_LOOP": 1,
+              "TOOL_ERROR": 4
+            },
+            "error_message": "deadline exceeded",
+            "error_type": null,
+            "status": null
+          },
+          "severity": "CRITICAL",
+          "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+          "target_span_id": "af223195b54104dd",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "reason": "ambiguous_operation",
+        "side": "candidate"
+      },
+      {
+        "diagnostic": {
+          "confidence_score": 0.86,
+          "contributing_factors": [
+            "Matched deterministic rule TOOL_ERROR.",
+            "Tool output matched configured error indicators.",
+            "Same trace also triggered: AGENT_LOOP."
+          ],
+          "failure_type": "TOOL_ERROR",
+          "message": "Tool span 'payment.lookup' failed before the agent could use its result.",
+          "metadata": {
+            "co_occurring_failure_types": {
+              "AGENT_LOOP": 1,
+              "TOOL_ERROR": 4
+            },
+            "error_message": "deadline exceeded",
+            "error_type": null,
+            "status": null
+          },
+          "severity": "CRITICAL",
+          "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+          "target_span_id": "f2eba5af139bfcf3",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "reason": "ambiguous_operation",
+        "side": "candidate"
+      },
+      {
+        "diagnostic": {
+          "confidence_score": 0.86,
+          "contributing_factors": [
+            "Matched deterministic rule TOOL_ERROR.",
+            "Tool output matched configured error indicators.",
+            "Same trace also triggered: AGENT_LOOP."
+          ],
+          "failure_type": "TOOL_ERROR",
+          "message": "Tool span 'payment.lookup' failed before the agent could use its result.",
+          "metadata": {
+            "co_occurring_failure_types": {
+              "AGENT_LOOP": 1,
+              "TOOL_ERROR": 4
+            },
+            "error_message": "deadline exceeded",
+            "error_type": null,
+            "status": null
+          },
+          "severity": "CRITICAL",
+          "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+          "target_span_id": "fbe15632c9e46a32",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "reason": "ambiguous_operation",
+        "side": "candidate"
+      },
+      {
+        "diagnostic": {
+          "confidence_score": 0.9,
+          "contributing_factors": [
+            "Matched deterministic rule TOOL_ERROR.",
+            "Tool output matched configured error indicators.",
+            "Same span also triggered: AGENT_LOOP."
+          ],
+          "failure_type": "TOOL_ERROR",
+          "message": "Tool span 'payment.lookup' failed before the agent could use its result.",
+          "metadata": {
+            "co_occurring_failure_types": {
+              "AGENT_LOOP": 1,
+              "TOOL_ERROR": 4
+            },
+            "error_message": "deadline exceeded",
+            "error_type": null,
+            "status": null
+          },
+          "severity": "CRITICAL",
+          "suggested_fix": "Handle the tool exception explicitly, return a typed failure payload, and prevent the agent from retrying identical inputs indefinitely.",
+          "target_span_id": "da246911ff8410d7",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "reason": "ambiguous_operation",
+        "side": "candidate"
+      },
+      {
+        "diagnostic": {
+          "confidence_score": 0.94,
+          "contributing_factors": [
+            "Matched deterministic rule AGENT_LOOP.",
+            "Repeated identical action signature 4 time(s).",
+            "Same span also triggered: TOOL_ERROR."
+          ],
+          "failure_type": "AGENT_LOOP",
+          "message": "Repeated agent/tool call pattern detected 4 times: TOOL:payment.lookup:{'invoice_id': 'inv-204'}.",
+          "metadata": {
+            "co_occurring_failure_types": {
+              "AGENT_LOOP": 1,
+              "TOOL_ERROR": 4
+            },
+            "repeat_count": 4,
+            "signature": "TOOL:payment.lookup:{'invoice_id': 'inv-204'}"
+          },
+          "severity": "CRITICAL",
+          "suggested_fix": "Add max-iteration guards, persist tool results in state, and stop retrying when tool inputs are unchanged.",
+          "target_span_id": "da246911ff8410d7",
+          "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+        },
+        "reason": "ambiguous_operation",
+        "side": "candidate"
+      }
+    ]
+  },
+  "operations": {
+    "added": [],
+    "ambiguous": [
+      {
+        "ambiguity_reason": "Equivalent operation group changed cardinality; individual correspondence is undefined.",
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "09d4d02dd93450ab",
+            "span_kind": "INTERNAL",
+            "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "af223195b54104dd",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "da246911ff8410d7",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "f2eba5af139bfcf3",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          },
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:1a02bba62fcdd61a09a46d4f63fba49481968a873af0564aaa00167d7f061750",
+            "normalized_name": "payment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "fbe15632c9e46a32",
+            "span_kind": "INTERNAL",
+            "trace_id": "8f5ce7c3284dc7d08f85101376f235f7"
+          }
+        ],
+        "classification": "group_matched",
+        "confidence": 1.0,
+        "evidence": [
+          "All operations share an exact operation fingerprint.",
+          "All operations share an equivalent structural neighborhood.",
+          "No timestamps or source order were used to assign occurrence identity."
+        ]
+      }
+    ],
+    "removed": []
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 0,
+    "ambiguous_groups": 1,
+    "diagnostics_added": 0,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 5,
+    "ordering_changes": 0,
+    "removed_operations": 0,
+    "topology_changes": 0,
+    "total_changes": 5,
+    "value_changes": 0
+  },
+  "topology_changes": [],
+  "value_changes": []
+}

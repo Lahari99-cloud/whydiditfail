@@ -1,0 +1,116 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "aeaf982d7516bd99",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "compliance.rag",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "4bb39431571e2e12",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "policy.search",
+      "output": {
+        "documents": []
+      },
+      "parent_id": "aeaf982d7516bd99",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "1e00c294a085f900",
+      "input": {
+        "value": "No retrieved policy."
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "policy.answer",
+      "output": {
+        "value": "Escalation is optional for 72 hours."
+      },
+      "parent_id": "aeaf982d7516bd99",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "23f4c24e4ef4b3a8",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "executive.summary",
+      "output": {
+        "value": "Policy allows a 72-hour delay."
+      },
+      "parent_id": "aeaf982d7516bd99",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "80be6a573bc001a948ee0716178a7dc3"
+    }
+  ]
+}

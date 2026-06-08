@@ -13,6 +13,7 @@ from typing import Any
 from wdif.config import WdifConfig
 from wdif.config.engine import _config_from_mapping
 from wdif.engine import DiagnosticEngine
+from wdif.evidence import EvidenceBundle
 from wdif.models import FailureDiagnostic, TraceSpan
 from wdif.parser import OpenInferenceParser
 
@@ -123,10 +124,12 @@ class EvidenceSnapshotEngine:
         config: WdifConfig | None = None,
     ) -> EvidenceSnapshot:
         roots = _load_roots(trace_file)
+        evidence_bundle = _load_evidence_bundle(trace_file)
         return self.capture_roots(
             roots=roots,
             trace_source=str(trace_file),
             config=config or WdifConfig.default(),
+            evidence_bundle=evidence_bundle,
         )
 
     def capture_roots(
@@ -134,6 +137,7 @@ class EvidenceSnapshotEngine:
         roots: list[TraceSpan],
         trace_source: str,
         config: WdifConfig | None = None,
+        evidence_bundle: EvidenceBundle | None = None,
     ) -> EvidenceSnapshot:
         if not self.policy.enabled:
             raise ValueError("Replay snapshot capture is disabled by policy.")
@@ -163,6 +167,11 @@ class EvidenceSnapshotEngine:
             metadata={
                 "span_count": sum(len(root.walk()) for root in roots),
                 "diagnostic_count": len(diagnostics),
+                **(
+                    {"evidence_bundle_v2": evidence_bundle.canonical_dict()}
+                    if evidence_bundle is not None
+                    else {}
+                ),
             },
         )
         snapshot.snapshot_hash = snapshot.compute_hash()
@@ -330,6 +339,25 @@ def _load_roots(trace_file: Path) -> list[TraceSpan]:
         return roots
     payload = json.loads(trace_file.read_text(encoding="utf-8"))
     return parser.parse_file_payload(payload)
+
+
+def _load_evidence_bundle(trace_file: Path) -> EvidenceBundle | None:
+    try:
+        if trace_file.suffix.lower() == ".jsonl":
+            spans = []
+            for line in trace_file.read_text(encoding="utf-8").splitlines():
+                if not line.strip():
+                    continue
+                item = json.loads(line)
+                if isinstance(item, dict) and isinstance(item.get("spans"), list):
+                    spans.extend(item["spans"])
+                else:
+                    spans.append(item)
+            return EvidenceBundle.from_payload({"spans": spans})
+        payload = json.loads(trace_file.read_text(encoding="utf-8"))
+        return EvidenceBundle.from_payload(payload)
+    except (OSError, json.JSONDecodeError, ValueError):
+        return None
 
 
 def _canonical_diagnostics(diagnostics: list[FailureDiagnostic]) -> list[dict[str, Any]]:

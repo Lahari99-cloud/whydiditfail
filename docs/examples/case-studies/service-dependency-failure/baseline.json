@@ -1,0 +1,87 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "cdcf502251786418",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "assistant.request",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "a701ea74fb1bdc3c0724c923e1543c99"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "model_gateway",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "f675eb39c3e799a3",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "model.gateway",
+      "output": {
+        "model": "reasoning-large",
+        "status": 200
+      },
+      "parent_id": "cdcf502251786418",
+      "resource": {
+        "attributes": {
+          "service.name": "model-gateway",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "a701ea74fb1bdc3c0724c923e1543c99"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "7ce467e423035e32",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "assistant.answer",
+      "output": {
+        "value": "Request completed."
+      },
+      "parent_id": "cdcf502251786418",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "a701ea74fb1bdc3c0724c923e1543c99"
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "rag",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 90,
+      "end_time_unix_nano": 90000000,
+      "id": "893ccd0fc1588cbb",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "support.rag",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "07a479a174a002c9c0eb82312c1d2fb9"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval",
+        "openinference.span.kind": "RETRIEVER",
+        "retrieval.result_count": 2,
+        "vector.index": "support-v42"
+      },
+      "end_time_ms": 30,
+      "end_time_unix_nano": 30000000,
+      "id": "2fd7b45501d4b02e",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "knowledge.search",
+      "output": {
+        "documents": [
+          {
+            "id": "policy-17"
+          },
+          {
+            "id": "policy-22"
+          }
+        ]
+      },
+      "parent_id": "893ccd0fc1588cbb",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval-api",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 5,
+      "start_time_unix_nano": 5000000,
+      "trace_id": "07a479a174a002c9c0eb82312c1d2fb9"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 85,
+      "end_time_unix_nano": 85000000,
+      "id": "dec908e58c3d6ff8",
+      "input": {
+        "value": "Use policy-17 and policy-22."
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "answer.generate",
+      "output": {
+        "value": "Refunds are available within 30 days."
+      },
+      "parent_id": "893ccd0fc1588cbb",
+      "resource": {
+        "attributes": {
+          "service.name": "generation-api",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 35,
+      "start_time_unix_nano": 35000000,
+      "trace_id": "07a479a174a002c9c0eb82312c1d2fb9"
+    }
+  ]
+}

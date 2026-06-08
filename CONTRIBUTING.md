@@ -1,63 +1,100 @@
 # Contributing to WDIF
 
-WDIF is deterministic causal reliability infrastructure. Contributions should strengthen reproducibility, evidence quality, and operational clarity.
+WDIF is evidence and regression infrastructure. Correctness, abstention, and
+reproducibility take priority over feature count.
 
-## Infrastructure Contribution Philosophy
+## Development Setup
 
-- Deterministic behavior is required for core RCA paths.
-- Replay correctness is mandatory for changes that affect diagnostics, ranking, normalization, or causal propagation.
-- Diagnostics must be reproducible from trace evidence.
-- WDIF should not use LLM-generated RCA in the core decision path.
-- Causal edges must be explainable from trace structure, diagnostic metadata, or documented rules.
-- Unknown or weak evidence should degrade confidence instead of producing unsupported certainty.
-- Security redaction belongs at serialization/output boundaries, not before diagnostic analysis.
+```bash
+git clone https://github.com/Lahari99-cloud/whydiditfail.git
+cd whydiditfail
+python -m pip install -e .
+python -m pip install pytest pytest-cov hypothesis build twine
+python -m pytest -q
+```
 
-## Required Checks
+Use Python 3.10-3.12. CI runs the supported-version matrix and a clean wheel
+installation smoke test.
 
-Before opening a PR:
+## Change Categories
+
+### Evidence contracts
+
+Changes to EvidenceBundle, canonical encoding, hashing, fingerprints,
+alignment, or EvidenceDiff must:
+
+- preserve unknown source evidence;
+- avoid synthesizing missing timestamps or fields;
+- keep randomized-ID and randomized-input-order tests;
+- explicitly version intentional semantic changes;
+- document backward compatibility and migration impact.
+
+### Replay and diagnostics
+
+Changes affecting normalization, ranking, diagnostics, or snapshot semantics
+must preserve deterministic replay or introduce a documented contract version.
+
+### Ingestion
+
+Add fixtures from the relevant official schema. Test unknown fields, dropped
+counts, malformed values, and partial evidence. Lossless ingestion means the
+source value remains recoverable even when WDIF cannot interpret it.
+
+### Performance
+
+Performance changes require a reproducible benchmark description. Do not trade
+away ambiguity or evidence preservation for a favorable throughput number.
+
+## Determinism Rules
+
+- Never use dictionary, filesystem, or input iteration order as identity.
+- Never use timestamps to resolve otherwise ambiguous operations.
+- Never use status, errors, outputs, token counts, or diagnostics as operation
+  identity.
+- Canonical output must be byte-stable for semantically equivalent inputs.
+- Duplicate indistinguishable operations must remain ambiguous.
+- Missing evidence must remain absent or be marked as legacy loss.
+
+## Required Tests
 
 ```bash
 python -m pytest -q
 python -m compileall wdif tests
+python -m build
+python -m twine check dist/*
 ```
 
-If your change affects replay, also run:
+Changes to v2 evidence or regression code should include applicable tests for:
 
-```bash
-wdif snapshot examples/openinference_trace.json --output reports/openinference_trace.wdif --json
-wdif replay reports/openinference_trace.wdif --json
-wdif diff reports/openinference_trace.wdif reports/openinference_trace.wdif --json
-```
+- randomized trace and span IDs;
+- randomized input order;
+- duplicate sibling operations;
+- missing parents and partial traces;
+- fan-out and fan-in;
+- cross-trace span-ID collisions;
+- JSON/protobuf preservation;
+- canonical byte stability.
 
-Replay should preserve:
+## Pull Requests
 
-- snapshot hash validity,
-- determinism manifest validity,
-- original-vs-replay diagnostic equality,
-- zero diff for identical snapshots.
+Keep each PR focused. Include:
 
-## Diagnostic Rules
+- the contract or behavior changed;
+- compatibility implications;
+- tests added;
+- benchmark impact, if any;
+- documentation changes;
+- known ambiguity or evidence-loss risks.
 
-New diagnostics should include:
-
-- a specific failure type,
-- severity routing support,
-- evidence metadata,
-- confidence or uncertainty metadata where appropriate,
-- a practical suggested fix,
-- tests covering positive and negative cases.
-
-## Causal Rules
-
-New causal propagation rules should document:
-
-- upstream trigger,
-- downstream effect,
-- required evidence,
-- abstention conditions,
-- confidence behavior,
-- graph explosion risk.
+Do not mix an evidence-contract change with unrelated refactoring.
 
 ## Documentation
 
-When a contribution changes architecture or operator behavior, update the relevant docs in `docs/` and the README if the first-run experience changes.
+Update the README only when the adoption path changes. Put detailed contracts
+in `docs/`. Comparison claims must link to primary project documentation and
+avoid absolute feature claims.
+
+## Security
+
+Do not post suspected vulnerabilities in public issues. Follow
+[SECURITY.md](SECURITY.md).

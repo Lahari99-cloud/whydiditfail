@@ -1,0 +1,61 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent",
+        "openinference.span.kind": "AGENT"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "0d1c64c538c9908b",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "billing.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "payment_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 20,
+      "end_time_unix_nano": 20000000,
+      "id": "09d4d02dd93450ab",
+      "input": {
+        "invoice_id": "inv-204"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "payment.lookup",
+      "output": {
+        "state": "paid"
+      },
+      "parent_id": "0d1c64c538c9908b",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 5,
+      "start_time_unix_nano": 5000000,
+      "trace_id": "b31d2b481c31a63d4b5f518e2b9130f1"
+    }
+  ]
+}

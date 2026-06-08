@@ -1,0 +1,18 @@
+{
+  "determinism_manifest_valid": true,
+  "diagnostic_diff": {
+    "added": [],
+    "changed": [],
+    "changed_count": 0,
+    "determinism_manifest": {
+      "valid": true
+    },
+    "removed": []
+  },
+  "matches_original": true,
+  "original_diagnostics": [],
+  "replay_diagnostics": [],
+  "replay_duration_ms": 0,
+  "snapshot_hash_valid": true,
+  "snapshot_id": "launch-demo:baseline"
+}

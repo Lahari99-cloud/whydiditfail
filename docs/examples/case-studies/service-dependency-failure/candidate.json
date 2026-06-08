@@ -1,0 +1,104 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain",
+        "openinference.span.kind": "CHAIN"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "251504c64555656c",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "assistant.request",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "efe9a9069c80e5599ac4ee586fab2e77"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "model_gateway",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "events": [
+        {
+          "attributes": {
+            "dependency": "model-provider",
+            "http.status_code": 503
+          },
+          "name": "dependency.failure"
+        }
+      ],
+      "id": "bd73ea31543d7403",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "model.gateway",
+      "output": {
+        "error": "upstream unavailable",
+        "status": 503
+      },
+      "parent_id": "251504c64555656c",
+      "resource": {
+        "attributes": {
+          "service.name": "model-gateway",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "status": {
+        "code": "ERROR",
+        "message": "upstream unavailable"
+      },
+      "trace_id": "efe9a9069c80e5599ac4ee586fab2e77"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "openinference.span.kind": "LLM"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "3d12fa19ffc7ddb5",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "assistant.answer",
+      "output": {
+        "error": "generation unavailable"
+      },
+      "parent_id": "251504c64555656c",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "status": {
+        "code": "ERROR",
+        "message": "dependency failure"
+      },
+      "trace_id": "efe9a9069c80e5599ac4ee586fab2e77"
+    }
+  ]
+}

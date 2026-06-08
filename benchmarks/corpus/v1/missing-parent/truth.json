@@ -1,0 +1,38 @@
+{
+  "case_id": "missing-parent",
+  "category": "missing-parent",
+  "description": "Equivalent orphan operations reference absent parents with different IDs.",
+  "distinct_fingerprint_pairs": [],
+  "expected_ambiguous_groups": [],
+  "expected_baseline_only": [],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "total_changes": 0
+  },
+  "expected_group_matches": [],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "orphan",
+      "baseline_span_id": "525ae4ac74cc9b27",
+      "candidate_logical_id": "orphan",
+      "candidate_span_id": "cb61b25497467063"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "orphan"
+      ],
+      "baseline_span_ids": [
+        "525ae4ac74cc9b27"
+      ],
+      "candidate_logical_ids": [
+        "orphan"
+      ],
+      "candidate_span_ids": [
+        "cb61b25497467063"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

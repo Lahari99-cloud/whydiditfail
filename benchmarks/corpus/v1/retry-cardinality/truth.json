@@ -1,0 +1,266 @@
+{
+  "case_id": "retry-cardinality",
+  "category": "retry",
+  "description": "Retry traces combine cardinality drift with equal-cardinality duplicates.",
+  "distinct_fingerprint_pairs": [
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "baseline",
+      "right_span_id": "8da9ad6c0e1a446f"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "baseline",
+      "right_span_id": "ae2a95cba373ff69"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "baseline",
+      "right_span_id": "0207dfc5e4e5cb85"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "candidate",
+      "right_span_id": "bbf213d3169e3e96"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "candidate",
+      "right_span_id": "27baede98bf45ff9"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "candidate",
+      "right_span_id": "fafb336c643488f1"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "4138be9c88d37ba7",
+      "right_side": "candidate",
+      "right_span_id": "898a70ea2f15d5e6"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8da9ad6c0e1a446f",
+      "right_side": "baseline",
+      "right_span_id": "ae2a95cba373ff69"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8da9ad6c0e1a446f",
+      "right_side": "baseline",
+      "right_span_id": "0207dfc5e4e5cb85"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8da9ad6c0e1a446f",
+      "right_side": "candidate",
+      "right_span_id": "b0de1ba7d948488a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8da9ad6c0e1a446f",
+      "right_side": "candidate",
+      "right_span_id": "fafb336c643488f1"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "8da9ad6c0e1a446f",
+      "right_side": "candidate",
+      "right_span_id": "898a70ea2f15d5e6"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "ae2a95cba373ff69",
+      "right_side": "candidate",
+      "right_span_id": "b0de1ba7d948488a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "ae2a95cba373ff69",
+      "right_side": "candidate",
+      "right_span_id": "bbf213d3169e3e96"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "ae2a95cba373ff69",
+      "right_side": "candidate",
+      "right_span_id": "27baede98bf45ff9"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "0207dfc5e4e5cb85",
+      "right_side": "candidate",
+      "right_span_id": "b0de1ba7d948488a"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "0207dfc5e4e5cb85",
+      "right_side": "candidate",
+      "right_span_id": "bbf213d3169e3e96"
+    },
+    {
+      "left_side": "baseline",
+      "left_span_id": "0207dfc5e4e5cb85",
+      "right_side": "candidate",
+      "right_span_id": "27baede98bf45ff9"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "b0de1ba7d948488a",
+      "right_side": "candidate",
+      "right_span_id": "bbf213d3169e3e96"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "b0de1ba7d948488a",
+      "right_side": "candidate",
+      "right_span_id": "27baede98bf45ff9"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "b0de1ba7d948488a",
+      "right_side": "candidate",
+      "right_span_id": "fafb336c643488f1"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "b0de1ba7d948488a",
+      "right_side": "candidate",
+      "right_span_id": "898a70ea2f15d5e6"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "bbf213d3169e3e96",
+      "right_side": "candidate",
+      "right_span_id": "fafb336c643488f1"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "bbf213d3169e3e96",
+      "right_side": "candidate",
+      "right_span_id": "898a70ea2f15d5e6"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "27baede98bf45ff9",
+      "right_side": "candidate",
+      "right_span_id": "fafb336c643488f1"
+    },
+    {
+      "left_side": "candidate",
+      "left_span_id": "27baede98bf45ff9",
+      "right_side": "candidate",
+      "right_span_id": "898a70ea2f15d5e6"
+    }
+  ],
+  "expected_ambiguous_groups": [
+    {
+      "baseline_logical_ids": [
+        "audit_1",
+        "audit_2"
+      ],
+      "baseline_span_ids": [
+        "ae2a95cba373ff69",
+        "0207dfc5e4e5cb85"
+      ],
+      "candidate_logical_ids": [
+        "audit_a",
+        "audit_b"
+      ],
+      "candidate_span_ids": [
+        "fafb336c643488f1",
+        "898a70ea2f15d5e6"
+      ]
+    }
+  ],
+  "expected_baseline_only": [],
+  "expected_candidate_only": [],
+  "expected_diff_summary": {
+    "ambiguous_groups": 2,
+    "total_changes": 0
+  },
+  "expected_group_matches": [
+    {
+      "baseline_logical_ids": [
+        "attempt"
+      ],
+      "baseline_span_ids": [
+        "8da9ad6c0e1a446f"
+      ],
+      "candidate_logical_ids": [
+        "attempt_1",
+        "attempt_2"
+      ],
+      "candidate_span_ids": [
+        "bbf213d3169e3e96",
+        "27baede98bf45ff9"
+      ]
+    }
+  ],
+  "expected_pairs": [
+    {
+      "baseline_logical_id": "root",
+      "baseline_span_id": "4138be9c88d37ba7",
+      "candidate_logical_id": "root",
+      "candidate_span_id": "b0de1ba7d948488a"
+    }
+  ],
+  "fingerprint_equivalent_groups": [
+    {
+      "baseline_logical_ids": [
+        "root"
+      ],
+      "baseline_span_ids": [
+        "4138be9c88d37ba7"
+      ],
+      "candidate_logical_ids": [
+        "root"
+      ],
+      "candidate_span_ids": [
+        "b0de1ba7d948488a"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "attempt"
+      ],
+      "baseline_span_ids": [
+        "8da9ad6c0e1a446f"
+      ],
+      "candidate_logical_ids": [
+        "attempt_1",
+        "attempt_2"
+      ],
+      "candidate_span_ids": [
+        "bbf213d3169e3e96",
+        "27baede98bf45ff9"
+      ]
+    },
+    {
+      "baseline_logical_ids": [
+        "audit_1",
+        "audit_2"
+      ],
+      "baseline_span_ids": [
+        "ae2a95cba373ff69",
+        "0207dfc5e4e5cb85"
+      ],
+      "candidate_logical_ids": [
+        "audit_a",
+        "audit_b"
+      ],
+      "candidate_span_ids": [
+        "fafb336c643488f1",
+        "898a70ea2f15d5e6"
+      ]
+    }
+  ],
+  "schema_version": "wdif.benchmark-truth.v1"
+}

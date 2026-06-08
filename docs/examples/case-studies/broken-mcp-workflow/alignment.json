@@ -1,0 +1,307 @@
+{
+  "algorithm_version": "wdif.semantic-alignment.v1",
+  "candidate_pairs": [
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+        "normalized_name": "mcp.initialize",
+        "operation_type": "tool",
+        "service_identity": {
+          "name": "mcp-client",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "bdb02c797338ded7",
+        "span_kind": "INTERNAL",
+        "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+        "normalized_name": "mcp.initialize",
+        "operation_type": "tool",
+        "service_identity": {
+          "name": "mcp-client",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "fbefb698dc7639ad",
+        "span_kind": "INTERNAL",
+        "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    },
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+        "normalized_name": "mcp.workflow",
+        "operation_type": "agent",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "565863ff17b9a052",
+        "span_kind": "INTERNAL",
+        "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+        "normalized_name": "mcp.workflow",
+        "operation_type": "agent",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "5e11ea4436cb4bfe",
+        "span_kind": "INTERNAL",
+        "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    },
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+        "normalized_name": "mcp.tools.call",
+        "operation_type": "tool",
+        "service_identity": {
+          "name": "mcp-client",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "7295dcf563676c1b",
+        "span_kind": "INTERNAL",
+        "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+        "normalized_name": "mcp.tools.call",
+        "operation_type": "tool",
+        "service_identity": {
+          "name": "mcp-client",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "21f6c456a95e9701",
+        "span_kind": "INTERNAL",
+        "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    },
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+        "normalized_name": "mcp.tools.list",
+        "operation_type": "tool",
+        "service_identity": {
+          "name": "mcp-client",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "e957f23384818ab0",
+        "span_kind": "INTERNAL",
+        "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+        "normalized_name": "mcp.tools.list",
+        "operation_type": "tool",
+        "service_identity": {
+          "name": "mcp-client",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "4d56f7c662d0da74",
+        "span_kind": "INTERNAL",
+        "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    }
+  ],
+  "records": [
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+          "normalized_name": "mcp.initialize",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "bdb02c797338ded7",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:272bd3af99d16d743f80469036b762b1265b1d8241e354f80f143d8a01660947",
+          "normalized_name": "mcp.initialize",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "fbefb698dc7639ad",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+          "normalized_name": "mcp.workflow",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "565863ff17b9a052",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:29a42181614a6ddb77009698010810fb8aecd54af707d37f57a8b5a5ac3c789d",
+          "normalized_name": "mcp.workflow",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "5e11ea4436cb4bfe",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+          "normalized_name": "mcp.tools.call",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "7295dcf563676c1b",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:7306fb0eb7d49dc51ebb8c868f2920ffde0affcdb0e6833597635ddc64ded66f",
+          "normalized_name": "mcp.tools.call",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "21f6c456a95e9701",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+          "normalized_name": "mcp.tools.list",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "e957f23384818ab0",
+          "span_kind": "INTERNAL",
+          "trace_id": "62514a3eea2973edc86524e165a4ecc4"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:c04d2695178da0d41fae8da6ac573052f28e40226c427043a741576bba56f258",
+          "normalized_name": "mcp.tools.list",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "mcp-client",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "4d56f7c662d0da74",
+          "span_kind": "INTERNAL",
+          "trace_id": "9049b1daaee8ba18fdb80975d967528f"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    }
+  ],
+  "schema_version": "wdif.alignment.v1",
+  "summary": {
+    "matched": 4
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "case_count": 10,
+  "cases": [
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 3,
+      "ci_outcome": "failed",
+      "path": "rag-retrieval-regression",
+      "slug": "rag-retrieval-regression",
+      "summary": "A healthy support-answer pipeline begins returning no documents after an index deployment.",
+      "title": "RAG Retrieval Regression"
+    },
+    {
+      "baseline_spans": 2,
+      "candidate_spans": 5,
+      "ci_outcome": "failed",
+      "path": "tool-retry-storm",
+      "slug": "tool-retry-storm",
+      "summary": "A payment lookup changes from one successful call to four indistinguishable attempts.",
+      "title": "Tool Retry Storm"
+    },
+    {
+      "baseline_spans": 4,
+      "candidate_spans": 4,
+      "ci_outcome": "failed",
+      "path": "broken-mcp-workflow",
+      "slug": "broken-mcp-workflow",
+      "summary": "An MCP client initializes and lists tools, but the final tool call fails after a server upgrade.",
+      "title": "Broken MCP Workflow"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 6,
+      "ci_outcome": "failed",
+      "path": "agent-loop",
+      "slug": "agent-loop",
+      "summary": "A research agent repeats the same search action instead of terminating after observation.",
+      "title": "Agent Loop"
+    },
+    {
+      "baseline_spans": 2,
+      "candidate_spans": 2,
+      "ci_outcome": "failed",
+      "path": "context-explosion",
+      "slug": "context-explosion",
+      "summary": "A prompt assembly change expands a concise request into a massive repeated context.",
+      "title": "Context Explosion"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 2,
+      "ci_outcome": "failed",
+      "path": "missing-tool-response",
+      "slug": "missing-tool-response",
+      "summary": "A shipping tool span completes without response evidence, leaving the agent unable to continue.",
+      "title": "Missing Tool Response"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 4,
+      "ci_outcome": "failed",
+      "path": "hallucination-cascade",
+      "slug": "hallucination-cascade",
+      "summary": "An empty retrieval result feeds an unsupported answer that is then summarized as fact.",
+      "title": "Hallucination Cascade"
+    },
+    {
+      "baseline_spans": 2,
+      "candidate_spans": 2,
+      "ci_outcome": "failed",
+      "path": "malformed-tool-schema",
+      "slug": "malformed-tool-schema",
+      "summary": "A deployment changes a tool argument from an object to a string and the provider rejects the call.",
+      "title": "Malformed Tool Schema"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 3,
+      "ci_outcome": "failed",
+      "path": "retrieval-drift",
+      "slug": "retrieval-drift",
+      "summary": "A corpus refresh keeps retrieval healthy by count but silently changes the document set and rank order.",
+      "title": "Retrieval Drift"
+    },
+    {
+      "baseline_spans": 3,
+      "candidate_spans": 3,
+      "ci_outcome": "failed",
+      "path": "service-dependency-failure",
+      "slug": "service-dependency-failure",
+      "summary": "A model gateway dependency fails and propagates errors through the orchestrator response path.",
+      "title": "Service Dependency Failure"
+    }
+  ],
+  "schema_version": "wdif.case-study.v1",
+  "seed": 20260608
+}

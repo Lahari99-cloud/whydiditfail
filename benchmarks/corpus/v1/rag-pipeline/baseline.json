@@ -1,0 +1,104 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chain"
+      },
+      "id": "34907adb85513f0a",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "rag.query",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "ca10df86cdbda6f134af9ee694b5919d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "embedding"
+      },
+      "id": "ae54df288e6b0bf6",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "embed.query",
+      "parent_id": "34907adb85513f0a",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "ca10df86cdbda6f134af9ee694b5919d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "retrieval"
+      },
+      "id": "b6727177d967271c",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "vector.search",
+      "parent_id": "34907adb85513f0a",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "ca10df86cdbda6f134af9ee694b5919d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "reranking"
+      },
+      "id": "7ea392d0b4c7e3e9",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "rerank.documents",
+      "parent_id": "34907adb85513f0a",
+      "resource": {
+        "attributes": {
+          "service.name": "retrieval",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "ca10df86cdbda6f134af9ee694b5919d"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "2074e80c8a48ed93",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "generate.answer",
+      "parent_id": "34907adb85513f0a",
+      "resource": {
+        "attributes": {
+          "service.name": "generation",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "ca10df86cdbda6f134af9ee694b5919d"
+    }
+  ]
+}

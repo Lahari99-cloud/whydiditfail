@@ -1,0 +1,73 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "invoke_agent",
+        "openinference.span.kind": "AGENT"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "id": "6709a85c0d22edd8",
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "crm.agent",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "trace_id": "64e2cf773a442e967e878fd17192ca5c"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "customer_lookup",
+        "openinference.span.kind": "TOOL"
+      },
+      "end_time_ms": 1,
+      "end_time_unix_nano": 1000000,
+      "events": [
+        {
+          "attributes": {
+            "exception.type": "ValidationError"
+          },
+          "name": "exception"
+        }
+      ],
+      "id": "d9bb954f28bc91ba",
+      "input": {
+        "customer": "cus-7"
+      },
+      "instrumentation_scope": {
+        "name": "wdif.case-studies",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "crm.customer.lookup",
+      "output": {
+        "error": "customer must be object"
+      },
+      "parent_id": "6709a85c0d22edd8",
+      "resource": {
+        "attributes": {
+          "service.name": "agent-runtime",
+          "service.namespace": "wdif-case-study"
+        }
+      },
+      "start_time_ms": 0,
+      "start_time_unix_nano": 0,
+      "status": {
+        "code": "ERROR",
+        "message": "schema validation failed"
+      },
+      "trace_id": "64e2cf773a442e967e878fd17192ca5c"
+    }
+  ]
+}

@@ -5,18 +5,26 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: ${{ matrix.python-version }}
       - name: Install package
         run: |
+          python -m pip install --upgrade pip
           pip install -e .
-          pip install pytest pytest-cov
+          pip install pytest pytest-cov hypothesis "tomli>=2.0.1; python_version < '3.11'"
       - name: Run tests
         run: python -m pytest -q
       - name: Compile check
@@ -25,3 +33,27 @@ jobs:
         run: |
           python generate_chaos_logs.py
           wdif stream chaos_dirty_stream.jsonl --dlq chaos.corrupted.log --json
+
+  package:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build and validate distributions
+        run: |
+          python -m pip install --upgrade pip build twine
+          python -m build
+          python -m twine check dist/*
+      - name: Install wheel in a clean environment
+        run: |
+          python -m venv /tmp/wdif-smoke
+          /tmp/wdif-smoke/bin/python -m pip install --upgrade pip
+          /tmp/wdif-smoke/bin/python -m pip install dist/*.whl
+      - name: Smoke test installed CLI and deterministic replay
+        run: |
+          /tmp/wdif-smoke/bin/wdif --help
+          /tmp/wdif-smoke/bin/wdif snapshot examples/openinference_trace.json --output /tmp/openinference_trace.wdif --json
+          /tmp/wdif-smoke/bin/wdif replay /tmp/openinference_trace.wdif --json

@@ -1,0 +1,86 @@
+{
+  "spans": [
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "5b9c560110604086",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "assistant",
+      "parent_id": null,
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "37569e3eab2fb0ebb9f2db93a3b0bcbc"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "weather"
+      },
+      "id": "314504083a1fc2b1",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "tool.call",
+      "parent_id": "5b9c560110604086",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "37569e3eab2fb0ebb9f2db93a3b0bcbc"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "billing"
+      },
+      "id": "8265556626667378",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "tool.call",
+      "parent_id": "5b9c560110604086",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "37569e3eab2fb0ebb9f2db93a3b0bcbc"
+    },
+    {
+      "attributes": {
+        "gen_ai.operation.name": "chat"
+      },
+      "id": "c9416c874f2b0423",
+      "instrumentation_scope": {
+        "name": "wdif.benchmark",
+        "version": "1.0"
+      },
+      "kind": "INTERNAL",
+      "name": "assistant.final",
+      "parent_id": "5b9c560110604086",
+      "resource": {
+        "attributes": {
+          "service.name": "orchestrator",
+          "service.namespace": "ai"
+        }
+      },
+      "trace_id": "37569e3eab2fb0ebb9f2db93a3b0bcbc"
+    }
+  ]
+}

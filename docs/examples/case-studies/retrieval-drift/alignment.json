@@ -1,0 +1,233 @@
+{
+  "algorithm_version": "wdif.semantic-alignment.v1",
+  "candidate_pairs": [
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:04e6801917e31633dc4d44e5e2f20a06815c2ef805fe436d788496d578fdb4e0",
+        "normalized_name": "legal.search",
+        "operation_type": "retriever",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "274980804bccbf99",
+        "span_kind": "INTERNAL",
+        "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:04e6801917e31633dc4d44e5e2f20a06815c2ef805fe436d788496d578fdb4e0",
+        "normalized_name": "legal.search",
+        "operation_type": "retriever",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "beedcd942f7c1288",
+        "span_kind": "INTERNAL",
+        "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    },
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:78a042e640f68c4790af65758b78d10927c605c8665cf84a56ffd73cb0472d41",
+        "normalized_name": "legal.rag",
+        "operation_type": "chain",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "e6bdfb11db5eca29",
+        "span_kind": "INTERNAL",
+        "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:78a042e640f68c4790af65758b78d10927c605c8665cf84a56ffd73cb0472d41",
+        "normalized_name": "legal.rag",
+        "operation_type": "chain",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "27333e47375ac5fe",
+        "span_kind": "INTERNAL",
+        "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    },
+    {
+      "baseline": {
+        "fingerprint": "wdif.operation-fingerprint.v1:c9b452815b073a71cdb5894291bf5ca9174049d5bb3f16f51da369eb6e0ad8d9",
+        "normalized_name": "legal.answer",
+        "operation_type": "llm",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "45b5ae553138bedb",
+        "span_kind": "INTERNAL",
+        "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+      },
+      "candidate": {
+        "fingerprint": "wdif.operation-fingerprint.v1:c9b452815b073a71cdb5894291bf5ca9174049d5bb3f16f51da369eb6e0ad8d9",
+        "normalized_name": "legal.answer",
+        "operation_type": "llm",
+        "service_identity": {
+          "name": "agent-runtime",
+          "namespace": "wdif-case-study"
+        },
+        "span_id": "5e8be2cfaaf6c464",
+        "span_kind": "INTERNAL",
+        "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+      },
+      "score": 1.0,
+      "score_components": {
+        "child_neighborhood": 1.0,
+        "linked_neighborhood": 1.0,
+        "normalized_name": 1.0,
+        "operation_fingerprint": 1.0,
+        "operation_type": 1.0,
+        "parent_neighborhood": 1.0,
+        "service_identity": 1.0,
+        "span_kind": 1.0,
+        "stable_attributes": 1.0
+      }
+    }
+  ],
+  "records": [
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:04e6801917e31633dc4d44e5e2f20a06815c2ef805fe436d788496d578fdb4e0",
+          "normalized_name": "legal.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "274980804bccbf99",
+          "span_kind": "INTERNAL",
+          "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:04e6801917e31633dc4d44e5e2f20a06815c2ef805fe436d788496d578fdb4e0",
+          "normalized_name": "legal.search",
+          "operation_type": "retriever",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "beedcd942f7c1288",
+          "span_kind": "INTERNAL",
+          "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:78a042e640f68c4790af65758b78d10927c605c8665cf84a56ffd73cb0472d41",
+          "normalized_name": "legal.rag",
+          "operation_type": "chain",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "e6bdfb11db5eca29",
+          "span_kind": "INTERNAL",
+          "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:78a042e640f68c4790af65758b78d10927c605c8665cf84a56ffd73cb0472d41",
+          "normalized_name": "legal.rag",
+          "operation_type": "chain",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "27333e47375ac5fe",
+          "span_kind": "INTERNAL",
+          "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    },
+    {
+      "baseline": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:c9b452815b073a71cdb5894291bf5ca9174049d5bb3f16f51da369eb6e0ad8d9",
+          "normalized_name": "legal.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "45b5ae553138bedb",
+          "span_kind": "INTERNAL",
+          "trace_id": "c77edde6cc7a22a4fc94bdec97ebe022"
+        }
+      ],
+      "candidate": [
+        {
+          "fingerprint": "wdif.operation-fingerprint.v1:c9b452815b073a71cdb5894291bf5ca9174049d5bb3f16f51da369eb6e0ad8d9",
+          "normalized_name": "legal.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "5e8be2cfaaf6c464",
+          "span_kind": "INTERNAL",
+          "trace_id": "d52685157a1bfdc3cb299c9adaaaa1c2"
+        }
+      ],
+      "classification": "matched",
+      "confidence": 1.0,
+      "evidence": [
+        "Exact operation fingerprint match.",
+        "Equivalent parent/child/link neighborhood."
+      ]
+    }
+  ],
+  "schema_version": "wdif.alignment.v1",
+  "summary": {
+    "matched": 3
+  }
+}

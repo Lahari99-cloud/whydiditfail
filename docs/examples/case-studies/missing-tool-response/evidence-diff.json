@@ -1,0 +1,298 @@
+{
+  "algorithm_version": "wdif.structural-regression.v1",
+  "alignment": {
+    "algorithm_version": "wdif.semantic-alignment.v1",
+    "candidate_pairs": [
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:2b0aad2751329e2aca413563bc5662d3cf63fa08d3eb9e3d369c69113363a13d",
+          "normalized_name": "shipping.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "206c6d97420bc3ae",
+          "span_kind": "INTERNAL",
+          "trace_id": "82413ad728e4e59e5cdfde9ef1034628"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:2b0aad2751329e2aca413563bc5662d3cf63fa08d3eb9e3d369c69113363a13d",
+          "normalized_name": "shipping.agent",
+          "operation_type": "agent",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "aedff9c6fdb1d174",
+          "span_kind": "INTERNAL",
+          "trace_id": "d7625c46dde7da5f22fa32dced0a7d6a"
+        },
+        "score": 0.96,
+        "score_components": {
+          "child_neighborhood": 0.5,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      },
+      {
+        "baseline": {
+          "fingerprint": "wdif.operation-fingerprint.v1:f32f189b0963aefc1b367a84593efc27b47bbf3b09bd42da73f9adf4dc0b03b9",
+          "normalized_name": "shipment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "d14232365ff248b2",
+          "span_kind": "INTERNAL",
+          "trace_id": "82413ad728e4e59e5cdfde9ef1034628"
+        },
+        "candidate": {
+          "fingerprint": "wdif.operation-fingerprint.v1:f32f189b0963aefc1b367a84593efc27b47bbf3b09bd42da73f9adf4dc0b03b9",
+          "normalized_name": "shipment.lookup",
+          "operation_type": "tool",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "6222c4a283a08238",
+          "span_kind": "INTERNAL",
+          "trace_id": "d7625c46dde7da5f22fa32dced0a7d6a"
+        },
+        "score": 1.0,
+        "score_components": {
+          "child_neighborhood": 1.0,
+          "linked_neighborhood": 1.0,
+          "normalized_name": 1.0,
+          "operation_fingerprint": 1.0,
+          "operation_type": 1.0,
+          "parent_neighborhood": 1.0,
+          "service_identity": 1.0,
+          "span_kind": 1.0,
+          "stable_attributes": 1.0
+        }
+      }
+    ],
+    "records": [
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:2b0aad2751329e2aca413563bc5662d3cf63fa08d3eb9e3d369c69113363a13d",
+            "normalized_name": "shipping.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "206c6d97420bc3ae",
+            "span_kind": "INTERNAL",
+            "trace_id": "82413ad728e4e59e5cdfde9ef1034628"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:2b0aad2751329e2aca413563bc5662d3cf63fa08d3eb9e3d369c69113363a13d",
+            "normalized_name": "shipping.agent",
+            "operation_type": "agent",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "aedff9c6fdb1d174",
+            "span_kind": "INTERNAL",
+            "trace_id": "d7625c46dde7da5f22fa32dced0a7d6a"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 0.96,
+        "evidence": [
+          "Equivalent operation fingerprint.",
+          "Equivalent logical service identity.",
+          "Equivalent operation type.",
+          "Equivalent span kind.",
+          "Equivalent normalized span name.",
+          "Equivalent stable semantic attributes.",
+          "Equivalent parent neighborhood.",
+          "Equivalent linked-operation neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:f32f189b0963aefc1b367a84593efc27b47bbf3b09bd42da73f9adf4dc0b03b9",
+            "normalized_name": "shipment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "d14232365ff248b2",
+            "span_kind": "INTERNAL",
+            "trace_id": "82413ad728e4e59e5cdfde9ef1034628"
+          }
+        ],
+        "candidate": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:f32f189b0963aefc1b367a84593efc27b47bbf3b09bd42da73f9adf4dc0b03b9",
+            "normalized_name": "shipment.lookup",
+            "operation_type": "tool",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "6222c4a283a08238",
+            "span_kind": "INTERNAL",
+            "trace_id": "d7625c46dde7da5f22fa32dced0a7d6a"
+          }
+        ],
+        "classification": "matched",
+        "confidence": 1.0,
+        "evidence": [
+          "Exact operation fingerprint match.",
+          "Equivalent parent/child/link neighborhood."
+        ]
+      },
+      {
+        "baseline": [
+          {
+            "fingerprint": "wdif.operation-fingerprint.v1:f87a88c0092ad7c6652bb426adb1452a4ec278c0c61c4edeb0d0615017133ec1",
+            "normalized_name": "shipping.answer",
+            "operation_type": "llm",
+            "service_identity": {
+              "name": "agent-runtime",
+              "namespace": "wdif-case-study"
+            },
+            "span_id": "f6c15900793a46fd",
+            "span_kind": "INTERNAL",
+            "trace_id": "82413ad728e4e59e5cdfde9ef1034628"
+          }
+        ],
+        "candidate": [],
+        "classification": "baseline_only",
+        "confidence": 1.0,
+        "evidence": [
+          "No compatible candidate operation met the alignment threshold."
+        ]
+      }
+    ],
+    "schema_version": "wdif.alignment.v1",
+    "summary": {
+      "baseline_only": 1,
+      "matched": 2
+    }
+  },
+  "diagnostics": {
+    "added": [],
+    "changed": [],
+    "removed": [],
+    "unresolved": []
+  },
+  "operations": {
+    "added": [],
+    "ambiguous": [],
+    "removed": [
+      {
+        "operation": {
+          "fingerprint": "wdif.operation-fingerprint.v1:f87a88c0092ad7c6652bb426adb1452a4ec278c0c61c4edeb0d0615017133ec1",
+          "normalized_name": "shipping.answer",
+          "operation_type": "llm",
+          "service_identity": {
+            "name": "agent-runtime",
+            "namespace": "wdif-case-study"
+          },
+          "span_id": "f6c15900793a46fd",
+          "span_kind": "INTERNAL",
+          "trace_id": "82413ad728e4e59e5cdfde9ef1034628"
+        },
+        "operation_key": "wdif.operation.v1:67be21993231ecfccf3537b15bf5c1dd3c705c0afd1693f97c7a777056aa38c0"
+      }
+    ]
+  },
+  "ordering_algorithm_version": "wdif.interval-ordering.v1",
+  "ordering_changes": [],
+  "schema_version": "wdif.evidence-diff.v1",
+  "summary": {
+    "added_operations": 0,
+    "ambiguous_groups": 0,
+    "diagnostics_added": 0,
+    "diagnostics_changed": 0,
+    "diagnostics_removed": 0,
+    "diagnostics_unresolved": 0,
+    "ordering_changes": 0,
+    "removed_operations": 1,
+    "topology_changes": 0,
+    "total_changes": 3,
+    "value_changes": 2
+  },
+  "topology_changes": [],
+  "value_changes": [
+    {
+      "after": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "execute_tool",
+          "value_type": "string"
+        },
+        {
+          "key": "gen_ai.tool.name",
+          "value": "shipment_lookup",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "TOOL",
+          "value_type": "string"
+        }
+      ],
+      "before": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": "execute_tool",
+          "value_type": "string"
+        },
+        {
+          "key": "gen_ai.tool.name",
+          "value": "shipment_lookup",
+          "value_type": "string"
+        },
+        {
+          "key": "openinference.span.kind",
+          "value": "TOOL",
+          "value_type": "string"
+        },
+        {
+          "key": "wdif.output.eta",
+          "value": "2026-06-10",
+          "value_type": "string"
+        }
+      ],
+      "category": "attributes",
+      "operation_key": "wdif.operation.v1:de89edeeb133df932ca78a16c0986b911fe205e70b1a20d247d0d41716f7ae86"
+    },
+    {
+      "after": [
+        {
+          "attributes": [
+            {
+              "key": "response_received",
+              "value": false,
+              "value_type": "bool"
+            }
+          ],
+          "dropped_attributes_count": 0,
+          "name": "stream.closed"
+        }
+      ],
+      "before": [],
+      "category": "events",
+      "operation_key": "wdif.operation.v1:de89edeeb133df932ca78a16c0986b911fe205e70b1a20d247d0d41716f7ae86"
+    }
+  ]
+}
